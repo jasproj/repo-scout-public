@@ -1,63 +1,78 @@
-# Repo Scout — 2026-11-28
+# Repo Scout — 2026-11-29
 
-Window: since 2026-11-25 (niche profiles wider, see each section) · queries 164 · raw 561 · trending 70 · awesome-list adds 1 · new scored 129 · clones dropped 0 · lure READMEs dropped 22
+Window: since 2026-11-26 (niche profiles wider, see each section) · queries 164 · raw 541 · trending 71 · awesome-list adds 1 · new scored 124 · clones dropped 0 · lure READMEs dropped 22
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-10-29_
+_Window: since 2026-10-30_
 
-- **[ekambrar100/Libra-TTS](https://github.com/ekambrar100/Libra-TTS)** · 11 pts · ★30 · 3.3★/day · Apache-2.0 · new
-  - Multilingual text-to-speech: 16 languages, 8 voices, 0.3B parameters, faster than real time on a Mac or a PC
+- **[shashanks44/play-ht-pro-2026](https://github.com/shashanks44/play-ht-pro-2026)** · 22 pts · ★72 · 72.0★/day · NOASSERTION · new ⚠ no-license
+  - Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.
+  - hits: speech, voice, script
+- **[whiterain1999/coqui-tts-studio](https://github.com/whiterain1999/coqui-tts-studio)** · 22 pts · ★72 · 72.0★/day · NOASSERTION · new ⚠ no-license
+  - Coqui TTS Studio for Windows 10/11. Generates natural-sounding speech from text using Coqui TTS models, letting you clone voices, tune pitch and speed, and export WAV files for narration or video voiceover.
   - hits: speech, voice
-- **[stepupgaming/booth](https://github.com/stepupgaming/booth)** · 7 pts · ★24 · 1.5★/day · Apache-2.0 · new
-  - Free, open-source text to speech for Windows. ZONOS3-Mini on your own NVIDIA GPU, with Claude support.
+- **[Riverbearfox/voice-ai-pro-2026](https://github.com/Riverbearfox/voice-ai-pro-2026)** · 21 pts · ★67 · 67.0★/day · NOASSERTION · new ⚠ no-license
+  - Voice AI Pro 2026 for Windows 10/11. Clones voices and generates speech from text, letting you narrate videos, build audiobooks and create multilingual voiceovers with adjustable tone and pacing.
+  - hits: speech, voice
+- **[YashRamirez/fakeyou-pro](https://github.com/YashRamirez/fakeyou-pro)** · 21 pts · ★64 · 64.0★/day · NOASSERTION · new ⚠ no-license
+  - Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voices and languages.
+  - hits: speech, voice, script
+- **[walkerjoko/lovo-ai-pro-2026](https://github.com/walkerjoko/lovo-ai-pro-2026)** · 21 pts · ★63 · 63.0★/day · NOASSERTION · new ⚠ no-license
+  - Lovo AI Pro 2026 for Windows 10/11. Generates voiceovers and narration from scripts, letting creators produce lifelike speech for videos, audiobooks and ads without hiring studio talent.
+  - hits: speech, voice, script
+- **[Abolfazlrwm/sokhan](https://github.com/Abolfazlrwm/sokhan)** · 14 pts · ★27 · 1.7★/day · NOASSERTION · new ⚠ no-license
+  - Persian-first speech-to-text: send a voice message, get a transcript and a summary. Self-hostable — FastAPI, faster-whisper, Next.js, Telegram bot.
+  - hits: speech, voice, whisper, script
+- **[moglearn/pronunciada](https://github.com/moglearn/pronunciada)** · 6 pts · ★31 · 2.4★/day · Apache-2.0 · new
+  - State-of-the-art pronunciation assessment that runs on your device. Open source, 10 languages, 52 MB.
   - hits: speech
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-10-29_
+_Window: since 2026-10-30_
 
 _No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-10-29_
+_Window: since 2026-10-30_
 
-- **[NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc)** · 20 pts · ★3675 · 14.9★/day · MIT · trending
-  - Open-source document signature platform. Not affiliated with DocuSign. 
-  - hits: affiliate
+- **[AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt)** · 30 pts · ★2705 · 3.3★/day · Apache-2.0 · active
+  - The /llms.txt file, helping language models use your website
+  - hits: llms.txt
+- **[rubenmarcus/aeo.js](https://github.com/rubenmarcus/aeo.js)** · 28 pts · ★150 · 0.5★/day · no license · active ⚠ no-license
+  - Answer Engine Optimization for the modern web. Make your site discoverable by ChatGPT, Claude, Perplexity & AI search engines. Generates llms.txt, robots.txt, sitemap, JSON-LD & more.
+  - hits: seo, json-ld, sitemap, llms.txt, geo
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-11-25_
+_Window: since 2026-11-26_
 
-- **[gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper)** · 46 pts · ★8467 · 6.4★/day · MIT · active
-  - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
-  - hits: mcp, agent, claude, api, scraper, scraping
-- **[im-xiangda-li/ProxmoxMCP-Plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus)** · 41 pts · ★672 · 1.2★/day · MIT · active
-  - Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.
-  - hits: mcp, agent, claude, llm, automation, api
-- **[lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)** · 39 pts · ★91 · 91.0★/day · NOASSERTION · new ⚠ no-license
-  - Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.
-  - hits: mcp, agent, claude, voice, video
-- **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** · 37 pts · ★10021 · 13.9★/day · MIT · active
-  - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-  - hits: mcp, alternative to
-- **[sol1560/Captae](https://github.com/sol1560/Captae)** · 36 pts · ★528 · 264.0★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0
-  - Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
-  - hits: mcp, browser, video
-- **[CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)** · 36 pts · ★78 · 78.0★/day · Apache-2.0 · new
-  - Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
-  - hits: mcp, agent
-- **[Zfinix/another](https://github.com/Zfinix/another)** · 30 pts · ★833 · 3.4★/day · MIT · active
-  - Mirror and control Android phones from your Mac, with an MCP server for AI agents and an another CLI. Built with Tauri and Rust.
-  - hits: mcp, agent, claude
-- **[0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig)** · 27 pts · ★9304 · 10.3★/day · MIT · active
-  - ⚙️🦀 Build modular and scalable LLM Applications in Rust
-  - hits: agent, llm, automation
-- **[MontFerret/ferret](https://github.com/MontFerret/ferret)** · 26 pts · ★6024 · 2.0★/day · Apache-2.0 · active
-  - Declarative data automation language and Go runtime for structured extraction workflows.
-  - hits: automation, workflow, api, scraping, browser
-- **[f/family-migration-story](https://github.com/f/family-migration-story)** · 25 pts · ★135 · 67.5★/day · MIT · new
-  - Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i
-  - hits: claude, video
+- **[SashaMIT/24-7-ai-orchestrator](https://github.com/SashaMIT/24-7-ai-orchestrator)** · 34 pts · ★71 · 71.0★/day · MIT · new
+  - Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.
+  - hits: agent, claude, llm
+- **[Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker)** · 31 pts · ★1737 · 6.1★/day · MIT · active
+  - Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels
+  - hits: agent, claude, video
+- **[edison7009/EchoBird](https://github.com/edison7009/EchoBird)** · 30 pts · ★3603 · 12.6★/day · MIT · active ⚠ pipe-to-shell installer
+  - All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.
+  - hits: claude, llm, voice
+- **[TomBadash/Mouser](https://github.com/TomBadash/Mouser)** · 28 pts · ★5403 · 19.4★/day · MIT · active
+  - A lightweight, open-source, fully local alternative to Logitech Options+ for remapping Logitech HID++ mice.
+  - hits: automation, alternative to
+- **[google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)** · 28 pts · ★6859 · 32.4★/day · Apache-2.0 · trending
+  - PaperOrchestra is a multi-agent framework for automated AI research paper writing.
+  - hits: agent
+- **[livekit-examples/agent-starter-react](https://github.com/livekit-examples/agent-starter-react)** · 28 pts · ★971 · 1.2★/day · MIT · active
+  - A complete voice AI frontend app for LiveKit Agents with Next.js
+  - hits: agent, starter, voice
+- **[rulego/rulego](https://github.com/rulego/rulego)** · 27 pts · ★1641 · 1.3★/day · Apache-2.0 · active
+  - ⛓️RuleGo is a lightweight, high-performance, embedded, next-generation component orchestration rule engine framework for Go.
+  - hits: mcp, automation, workflow
+- **[oil-oil/oil-slide](https://github.com/oil-oil/oil-slide)** · 26 pts · ★118 · 59.0★/day · MIT · new
+  - AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org
+  - hits: agent, claude
+- **[Adolanium/hermes-gadget-sdk](https://github.com/Adolanium/hermes-gadget-sdk)** · 26 pts · ★597 · 10.5★/day · MIT · active
+  - Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.
+  - hits: agent, voice
