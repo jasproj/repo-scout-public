@@ -1,78 +1,81 @@
-# Repo Scout — 2026-11-29
+# Repo Scout — 2026-11-30
 
-Window: since 2026-11-26 (niche profiles wider, see each section) · queries 164 · raw 541 · trending 71 · awesome-list adds 1 · new scored 124 · clones dropped 0 · lure READMEs dropped 22
+Window: since 2026-11-27 (niche profiles wider, see each section) · queries 164 · raw 563 · trending 70 · awesome-list adds 1 · new scored 119 · clones dropped 0 · lure READMEs dropped 12
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-10-30_
+_Window: since 2026-10-31_
 
-- **[shashanks44/play-ht-pro-2026](https://github.com/shashanks44/play-ht-pro-2026)** · 22 pts · ★72 · 72.0★/day · NOASSERTION · new ⚠ no-license
-  - Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.
-  - hits: speech, voice, script
-- **[whiterain1999/coqui-tts-studio](https://github.com/whiterain1999/coqui-tts-studio)** · 22 pts · ★72 · 72.0★/day · NOASSERTION · new ⚠ no-license
-  - Coqui TTS Studio for Windows 10/11. Generates natural-sounding speech from text using Coqui TTS models, letting you clone voices, tune pitch and speed, and export WAV files for narration or video voiceover.
-  - hits: speech, voice
-- **[Riverbearfox/voice-ai-pro-2026](https://github.com/Riverbearfox/voice-ai-pro-2026)** · 21 pts · ★67 · 67.0★/day · NOASSERTION · new ⚠ no-license
-  - Voice AI Pro 2026 for Windows 10/11. Clones voices and generates speech from text, letting you narrate videos, build audiobooks and create multilingual voiceovers with adjustable tone and pacing.
-  - hits: speech, voice
-- **[YashRamirez/fakeyou-pro](https://github.com/YashRamirez/fakeyou-pro)** · 21 pts · ★64 · 64.0★/day · NOASSERTION · new ⚠ no-license
-  - Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voices and languages.
-  - hits: speech, voice, script
-- **[walkerjoko/lovo-ai-pro-2026](https://github.com/walkerjoko/lovo-ai-pro-2026)** · 21 pts · ★63 · 63.0★/day · NOASSERTION · new ⚠ no-license
-  - Lovo AI Pro 2026 for Windows 10/11. Generates voiceovers and narration from scripts, letting creators produce lifelike speech for videos, audiobooks and ads without hiring studio talent.
-  - hits: speech, voice, script
-- **[Abolfazlrwm/sokhan](https://github.com/Abolfazlrwm/sokhan)** · 14 pts · ★27 · 1.7★/day · NOASSERTION · new ⚠ no-license
-  - Persian-first speech-to-text: send a voice message, get a transcript and a summary. Self-hostable — FastAPI, faster-whisper, Next.js, Telegram bot.
-  - hits: speech, voice, whisper, script
-- **[moglearn/pronunciada](https://github.com/moglearn/pronunciada)** · 6 pts · ★31 · 2.4★/day · Apache-2.0 · new
-  - State-of-the-art pronunciation assessment that runs on your device. Open source, 10 languages, 52 MB.
+- **[umbercellar/fish-speech-local-ai](https://github.com/umbercellar/fish-speech-local-ai)** · 25 pts · ★319 · 319.0★/day · MIT · new
+  - Fish Speech Local Ai, Fish Speech Local Ai Windows, Fish Speech Local Ai, Fish Speech
   - hits: speech
+- **[phatlines/googleflow-prompter](https://github.com/phatlines/googleflow-prompter)** · 12 pts · ★32 · 8.0★/day · MIT · new
+  - 
+  - hits: prompter
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-10-30_
+_Window: since 2026-10-31_
 
 _No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-10-30_
+_Window: since 2026-10-31_
 
-- **[AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt)** · 30 pts · ★2705 · 3.3★/day · Apache-2.0 · active
-  - The /llms.txt file, helping language models use your website
-  - hits: llms.txt
-- **[rubenmarcus/aeo.js](https://github.com/rubenmarcus/aeo.js)** · 28 pts · ★150 · 0.5★/day · no license · active ⚠ no-license
-  - Answer Engine Optimization for the modern web. Make your site discoverable by ChatGPT, Claude, Perplexity & AI search engines. Generates llms.txt, robots.txt, sitemap, JSON-LD & more.
-  - hits: seo, json-ld, sitemap, llms.txt, geo
+- **[rootsiemen/seo-agent-tools](https://github.com/rootsiemen/seo-agent-tools)** · 40 pts · ★33 · 8.2★/day · MIT · new
+  - 14 AI SEO agents + free clickable SEO checker tools — Technical, Schema, Sitemap, On-Page, Meta Tags, Robots.txt, AI Readiness, Images, Local, Backlinks, Competitor, Internal Links, Content Brief and Keyword research. Live on frinjo.me/seo
+  - hits: seo, sitemap, internal link, backlink, keyword research, geo
+- **[IamRamgarhia/All-In-One-Free-SEO-Tool](https://github.com/IamRamgarhia/All-In-One-Free-SEO-Tool)** · 34 pts · ★150 · 0.7★/day · MIT · active
+  - Free SEO tool — open-source, self-hosted alternative to Ahrefs, Semrush & Moz. 96 tools: site audits, rank tracking, keyword research, AI search visibility (ChatGPT, Perplexity, Gemini, AI Overviews), content briefs, backlinks, local SEO, white-label reports, and an agent that applies fixes. One-cli
+  - hits: seo, backlink, keyword research, geo
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-11-26_
+_Window: since 2026-11-27_
 
-- **[SashaMIT/24-7-ai-orchestrator](https://github.com/SashaMIT/24-7-ai-orchestrator)** · 34 pts · ★71 · 71.0★/day · MIT · new
-  - Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.
-  - hits: agent, claude, llm
-- **[Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker)** · 31 pts · ★1737 · 6.1★/day · MIT · active
-  - Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels
-  - hits: agent, claude, video
-- **[edison7009/EchoBird](https://github.com/edison7009/EchoBird)** · 30 pts · ★3603 · 12.6★/day · MIT · active ⚠ pipe-to-shell installer
-  - All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.
-  - hits: claude, llm, voice
-- **[TomBadash/Mouser](https://github.com/TomBadash/Mouser)** · 28 pts · ★5403 · 19.4★/day · MIT · active
-  - A lightweight, open-source, fully local alternative to Logitech Options+ for remapping Logitech HID++ mice.
-  - hits: automation, alternative to
-- **[google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)** · 28 pts · ★6859 · 32.4★/day · Apache-2.0 · trending
-  - PaperOrchestra is a multi-agent framework for automated AI research paper writing.
-  - hits: agent
-- **[livekit-examples/agent-starter-react](https://github.com/livekit-examples/agent-starter-react)** · 28 pts · ★971 · 1.2★/day · MIT · active
-  - A complete voice AI frontend app for LiveKit Agents with Next.js
-  - hits: agent, starter, voice
-- **[rulego/rulego](https://github.com/rulego/rulego)** · 27 pts · ★1641 · 1.3★/day · Apache-2.0 · active
-  - ⛓️RuleGo is a lightweight, high-performance, embedded, next-generation component orchestration rule engine framework for Go.
-  - hits: mcp, automation, workflow
-- **[oil-oil/oil-slide](https://github.com/oil-oil/oil-slide)** · 26 pts · ★118 · 59.0★/day · MIT · new
-  - AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org
+- **[mocasus/unprompted](https://github.com/mocasus/unprompted)** · 46 pts · ★464 · 464.0★/day · MIT · new
+  - Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents
   - hits: agent, claude
-- **[Adolanium/hermes-gadget-sdk](https://github.com/Adolanium/hermes-gadget-sdk)** · 26 pts · ★597 · 10.5★/day · MIT · active
-  - Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.
-  - hits: agent, voice
+- **[itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet)** · 33 pts · ★222 · 111.0★/day · MIT · new
+  - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+  - hits: agent, claude
+- **[uplandmiller/claude-code-cli-studio-x64](https://github.com/uplandmiller/claude-code-cli-studio-x64)** · 32 pts · ★509 · 509.0★/day · MIT · new
+  - Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli
+  - hits: claude
+- **[Mingo07-dev/Clean_your_phone](https://github.com/Mingo07-dev/Clean_your_phone)** · 31 pts · ★66 · 66.0★/day · MIT · new
+  - 🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.
+  - hits: agent, claude
+- **[StarKnightt/golden-line](https://github.com/StarKnightt/golden-line)** · 29 pts · ★129 · 129.0★/day · MIT · new
+  - An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next.
+  - hits: claude, api, browser
+- **[JiangNanGenius/floe-agent](https://github.com/JiangNanGenius/floe-agent)** · 29 pts · ★538 · 4.9★/day · MPL-2.0 · active
+  - Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。
+  - hits: agent, llm, voice
+- **[sable3581/claude-code-cli-windows-machine-id-reset](https://github.com/sable3581/claude-code-cli-windows-machine-id-reset)** · 27 pts · ★161 · 161.0★/day · MIT · new
+  - Claude Code CLI Windows Native, Claude Code CLI Windows Native Download Free Windows x64, Claude Code CLI Windows Native Pro Portable Setup Studio Edition, Clau
+  - hits: claude
+- **[browser-use/macos-harness](https://github.com/browser-use/macos-harness)** · 26 pts · ★1024 · 9.8★/day · MIT · active
+  - The simplest, thinnest harness that gives an LLM complete freedom to control a Mac.
+  - hits: agent, llm, automation, browser
+- **[seleniumartifact/t2i-fp8](https://github.com/seleniumartifact/t2i-fp8)** · 26 pts · ★285 · 285.0★/day · MIT · new
+  - T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8
+  - hits: llm
+- **[rebecca36334/upscayl-local-ai](https://github.com/rebecca36334/upscayl-local-ai)** · 26 pts · ★217 · 217.0★/day · MIT · new
+  - Upscayl Local Ai, Upscayl Local Ai Windows, Upscayl Local Ai, Upscayl
+  - hits: llm
+- **[gaborhood/ldsr-portable](https://github.com/gaborhood/ldsr-portable)** · 26 pts · ★215 · 215.0★/day · MIT · new
+  - LDSR — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).
+  - hits: llm
+- **[twinnydotdev/twinny](https://github.com/twinnydotdev/twinny)** · 26 pts · ★3710 · 3.1★/day · MIT · active
+  - Open-source AI coding assistant for VS Code. Coding agent, code completion, chat, edits and reviews with local or hosted models. Your models, your infrastructure.
+  - hits: agent, llm, self-hosted
+- **[giuseppe99barchetta/SuggestArr](https://github.com/giuseppe99barchetta/SuggestArr)** · 25 pts · ★1402 · 1.8★/day · MIT · active
+  - Effortlessly request recommended movies, TV shows and anime to Jellyseer/Overseer based on your recently watched content on Jellyfin, Plex or Emby—let SuggestArr handle it all automatically, keeping your library fresh with new and exciting content!
+  - hits: llm, automation, self-hosted, docker
+- **[vistagrove86/cherry-studio-llm-local-ai](https://github.com/vistagrove86/cherry-studio-llm-local-ai)** · 25 pts · ★199 · 199.0★/day · MIT · new
+  - Cherry LLM, Cherry LLM Download Free Windows x64, Cherry LLM Pro Portable Studio Setup, Cherry Llm Local AI
+  - hits: llm
+- **[reeves403/uncensored-fp8](https://github.com/reeves403/uncensored-fp8)** · 25 pts · ★197 · 197.0★/day · MIT · new
+  - Local Studio Uncensored Fp8, Uncensored Fp8, Local Studio, Uncensored Fp8
+  - hits: llm
