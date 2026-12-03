@@ -1,76 +1,73 @@
-# Repo Scout — 2026-12-02
+# Repo Scout — 2026-12-03
 
-Window: since 2026-11-29 (niche profiles wider, see each section) · queries 164 · raw 547 · trending 71 · awesome-list adds 2 · new scored 107 · clones dropped 0 · lure READMEs dropped 9
+Window: since 2026-11-30 (niche profiles wider, see each section) · queries 164 · raw 551 · trending 70 · awesome-list adds 2 · new scored 105 · clones dropped 0 · lure READMEs dropped 9
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-02_
+_Window: since 2026-11-03_
 
-- **[marselnenaj/tiny-voca-de](https://github.com/marselnenaj/tiny-voca-de)** · 25 pts · ★68 · 68.0★/day · Apache-2.0 · new
-  - Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on tiny-voca.
-  - hits: speech, voice
-- **[ysharma3501/VelvetVoice](https://github.com/ysharma3501/VelvetVoice)** · 12 pts · ★53 · 13.2★/day · Apache-2.0 · new
-  - High-quality, controllable, and efficient Text-to-speech
-  - hits: speech, voice
+- **[HumanHarness/MOGA](https://github.com/HumanHarness/MOGA)** · 1 pts · ★4 · 1.3★/day · MIT · awesome:punkpeye/awesome-mcp-servers
+  - Human taste, turned into lint. Agents make the motion graphics; you say what's off once, and every later video is checked against it.
+  - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-02_
+_Window: since 2026-11-03_
 
 _No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-02_
+_Window: since 2026-11-03_
 
 _No new candidates._
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-11-29_
+_Window: since 2026-11-30_
 
-- **[spider-rs/spider](https://github.com/spider-rs/spider)** · 43 pts · ★2868 · 0.9★/day · MIT · active
-  - Web crawler and scraper in Rust. The engine behind Spider Cloud.
-  - hits: mcp, agent, llm, automation, api, scraper, scraping, browser
-- **[AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade)** · 40 pts · ★78 · 26.0★/day · MIT · new
-  - Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.
-  - hits: mcp, agent, claude, llm, alternative to
-- **[xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent)** · 38 pts · ★186 · 93.0★/day · MIT · new
-  - 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway
-  - hits: agent, claude, self-hosted, docker
-- **[agent-sh/agentsys](https://github.com/agent-sh/agentsys)** · 34 pts · ★1028 · 3.2★/day · MIT · active
-  - AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Claude Code, OpenCode, Codex, Cursor, Kiro.
-  - hits: agent, claude, automation, workflow
-- **[xintu1314/screenbench](https://github.com/xintu1314/screenbench)** · 33 pts · ★152 · 76.0★/day · MIT · new
-  - Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.
-  - hits: mcp, claude
-- **[DonParalon85/memory-v.2-alpha](https://github.com/DonParalon85/memory-v.2-alpha)** · 31 pts · ★0 · 0.0★/day · MIT · awesome:punkpeye/awesome-mcp-servers
-  - Local-first long-term memory for AI agents: one SQLite file, MCP server, no cloud, offline installers.
-  - hits: mcp, agent, claude, llm, self-hosted, api
-- **[nottelabs/notte](https://github.com/nottelabs/notte)** · 31 pts · ★2087 · 2.9★/day · NOASSERTION · active ⚠ no-license
-  - Cloud browser infrastructure and web automation platform for your AI and coding agents
-  - hits: agent, llm, automation, browser
-- **[memex-lab/memex](https://github.com/memex-lab/memex)** · 28 pts · ★863 · 3.2★/day · GPL-3.0 · active ⚠ copyleft:gpl-3.0
-  - Open-source, local-first AI journal app for iOS and Android. Capture text, photos, and voice — AI agents organize them into timeline cards and insights. Your data stays on your device. Bring your own LLM (OpenAI, Claude, Gemini, Ollama, and more).
-  - hits: agent, claude, llm, voice
-- **[chrisryugj/kordoc](https://github.com/chrisryugj/kordoc)** · 27 pts · ★3205 · 12.9★/day · MIT · trending
-  - 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.
-  - hits: mcp, llm
-- **[TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework)** · 27 pts · ★11250 · 12.6★/day · NOASSERTION · active ⚠ no-license
-  -  Open-source framework for conversational voice AI agents
-  - hits: agent, voice, video
-- **[qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic)** · 26 pts · ★33853 · 15.1★/day · GPL-3.0 · active ⚠ copyleft:gpl-3.0
-  - A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux.
-  - hits: mcp, self-hosted
-- **[mugnavo/cove](https://github.com/mugnavo/cove)** · 25 pts · ★1408 · 1.7★/day · Unlicense · active
-  - The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui
-  - hits: saas, boilerplate, starter
-- **[eisenzopf/rvoip](https://github.com/eisenzopf/rvoip)** · 25 pts · ★622 · 1.0★/day · MIT · active
-  - Open-source Rust SIP/VoIP stack: SIP, WebRTC, SRTP and AI voice agents behind one API. RFC 7502-benchmarked.
-  - hits: agent, api, voice
-- **[centrifugal/centrifugo](https://github.com/centrifugal/centrifugo)** · 25 pts · ★11057 · 2.6★/day · Apache-2.0 · active
-  - Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket.io, Phoenix.PubSub, SignalR. Set up once and forever.
-  - hits: self-hosted, alternative to
-- **[pebblelumen31/pinokio-local-ai](https://github.com/pebblelumen31/pinokio-local-ai)** · 24 pts · ★191 · 95.5★/day · MIT · new
-  - Pinokio Local Ai, Pinokio Local Ai Windows, Pinokio Local Ai, Pinokio
+- **[jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot)** · 41 pts · ★48715 · 16.6★/day · Apache-2.0 · active
+  - 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型
+  - hits: mcp, agent, claude, llm
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** · 39 pts · ★2902 · 2902.0★/day · GPL-3.0 · new ⚠ copyleft:gpl-3.0
+  - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+  - hits: mcp, agent
+- **[kasonye/browser-pilot](https://github.com/kasonye/browser-pilot)** · 39 pts · ★150 · 150.0★/day · MIT · new
+  - Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.
+  - hits: mcp, agent, browser
+- **[figranium/browsers](https://github.com/figranium/browsers)** · 39 pts · ★793 · 2.3★/day · GPL-3.0 · active ⚠ copyleft:gpl-3.0
+  - Stack blocks visually to build complex browser workflows and execute them via API
+  - hits: agent, agentic, automation, workflow, api, scraping, browser
+- **[Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel)** · 33 pts · ★7348 · 7.3★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.
+  - hits: alternative to, open-source alternative
+- **[octelium/octelium](https://github.com/octelium/octelium)** · 33 pts · ★4225 · 7.5★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0, pipe-to-shell installer
+  - A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP gateway, a PaaS, an ngrok-alternative and a homelab infrastructure.
+  - hits: mcp, self-hosted, api
+- **[Anil-matcha/awesome-open-source-saas-alternatives](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives)** · 33 pts · ★3518 · 3.1★/day · no license · active ⚠ no-license
+  - Open source alternatives to paid SaaS apps: Notion, Slack, Auth0, Vercel and more. Curated list with licenses and GitHub stars.
+  - hits: self-hosted, saas, api
+- **[greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** · 33 pts · ★707 · 2.5★/day · NOASSERTION · active ⚠ no-license, pipe-to-shell installer
+  - Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (mac, windows, linux). The Open-Source Agentic Development Environment for running multiple coding agents in parallel. Run locally or self-host Remote Pane to manage agents from desktop or phone. Simplify multi-a
+  - hits: agent, agentic, claude
+- **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** · 32 pts · ★93684 · 39.0★/day · Apache-2.0 · active
+  - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
   - hits: llm
+- **[gee-fox/geefox](https://github.com/gee-fox/geefox)** · 30 pts · ★117 · 39.0★/day · NOASSERTION · new ⚠ no-license
+  - GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.
+  - hits: agent, automation, workflow, api, scraper, scraping, browser
+- **[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)** · 30 pts · ★88609 · 196.0★/day · NOASSERTION · active ⚠ no-license, pattern:tutorial
+  - 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
+  - hits: agent, llm
+- **[xianyu110/awesome-openclaw-tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial)** · 30 pts · ★4587 · 15.5★/day · NOASSERTION · active ⚠ no-license, pattern:tutorial
+  - OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部
+  - hits: agent, claude, llm, automation, self-hosted
+- **[pmh1314520/WebRPA](https://github.com/pmh1314520/WebRPA)** · 28 pts · ★1924 · 5.7★/day · NOASSERTION · active ⚠ no-license
+  - A powerful no-code automation tool. Build workflows via drag-and-drop modules for web scraping, form filling and automated testing. | 一款功能强大的自动化工具，通过拖拽模块的方式快速构建自动化工作流，无需编写任何代码即可实现网页数据采集、表单填写、自动化测试等任务。【QQ交流群：115069513】
+  - hits: automation, workflow, api, scraping
+- **[streamlit/streamlit](https://github.com/streamlit/streamlit)** · 27 pts · ★46608 · 17.5★/day · Apache-2.0 · active
+  - Streamlit — The agent-native framework for data apps and dashboards.
+  - hits: agent
+- **[dream-num/univer](https://github.com/dream-num/univer)** · 25 pts · ★32458 · 21.3★/day · Apache-2.0 · trending
+  - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+  - hits: agent
