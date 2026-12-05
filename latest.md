@@ -1,104 +1,92 @@
-# Repo Scout — 2026-12-04
+# Repo Scout — 2026-12-05
 
-Window: since 2026-12-01 (niche profiles wider, see each section) · queries 164 · raw 561 · trending 53 · awesome-list adds 12 · new scored 131 · clones dropped 0 · lure READMEs dropped 9
+Window: since 2026-12-02 (niche profiles wider, see each section) · queries 164 · raw 562 · trending 49 · awesome-list adds 10 · new scored 121 · clones dropped 0 · lure READMEs dropped 12
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-04_
+_Window: since 2026-11-05_
 
-- **[margelo/nitro-ui](https://github.com/margelo/nitro-ui)** · 15 pts · ★1591 · 20.1★/day · MIT · trending
-  - Build native iOS and Android apps with React and TypeScript.
-  - hits: script
-- **[robsannaa/mission-control](https://github.com/robsannaa/mission-control)** · 14 pts · ★622 · 2.1★/day · MIT · awesome:alvinreal/awesome-openclaw
-  - A GUI that runs on your Openclaw host and lets you totally manage it without touching the CLI. Not a technical user? Deploy it on agentbay.space
+- **[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** · 27 pts · ★16971 · 70.1★/day · MIT · trending
+  - Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pat
   - hits: obs
-- **[Hao0321/Editkin](https://github.com/Hao0321/Editkin)** · 13 pts · ★717 · 10.0★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
-  - Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands
+- **[GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp)** · 18 pts · ★1018 · 13.6★/day · no license · trending ⚠ no-license
+  - Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.
   - hits: script
-- **[amirrezamortazavifard/VoxaLocal](https://github.com/amirrezamortazavifard/VoxaLocal)** · 13 pts · ★34 · 3.1★/day · GPL-3.0 · new ⚠ copyleft:gpl-3.0
-  - 100% Offline, privacy-first Persian & English Speech Recognition Studio & Global Push-to-Talk Dictation desktop app powered by TinyASR Zipformer2 and Silero VAD.
-  - hits: speech, voice, speech recognition
-- **[stubbi/openclaw-operator](https://github.com/stubbi/openclaw-operator)** · 12 pts · ★399 · 1.3★/day · Apache-2.0 · awesome:alvinreal/awesome-openclaw
-  - Kubernetes operator for deploying and managing OpenClaw AI agent instances with production-grade security, observability, and lifecycle management.
-  - hits: obs
-- **[remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs)** · 11 pts · ★41360 · 10.2★/day · NOASSERTION · trending ⚠ no-license
-  - Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
-  - hits: obs
-- **[pioborgelt/thought-transfer](https://github.com/pioborgelt/thought-transfer)** · 7 pts · ★32 · 16.0★/day · MIT · new
-  - Transferring human inner-speech neural recordings into frozen Qwen2.5-7B-Instruct
-  - hits: speech
-- **[satviksinha/dictate](https://github.com/satviksinha/dictate)** · 6 pts · ★36 · 6.0★/day · MIT · new
-  - On-device dictation for iPhone: speak, get a tidy message typed into any app. Apple speech model + Qwen3.5 2B via MLX, nothing leaves the phone.
-  - hits: speech
-- **[hydra-db/openclaw-hydradb](https://github.com/hydra-db/openclaw-hydradb)** · 1 pts · ★5 · 0.0★/day · Apache-2.0 · awesome:alvinreal/awesome-openclaw
-  - OpenClaw plugin for HydraDB providing agentic memory with automatic conversation capture and recall
+- **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** · 13 pts · ★3190 · 13.7★/day · MIT · trending
+  - Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
   - hits: script
+- **[CesiumGS/cesium](https://github.com/CesiumGS/cesium)** · 11 pts · ★16017 · 3.0★/day · Apache-2.0 · trending
+  - An open-source JavaScript library for world-class 3D globes and maps :earth_americas:
+  - hits: script
+- **[bitpatchsouth07/wondershare-virbo-pro](https://github.com/bitpatchsouth07/wondershare-virbo-pro)** · 11 pts · ★49 · 24.5★/day · NOASSERTION · new ⚠ no-license
+  - Wondershare Virbo Pro: AI avatar video generator for Windows 10/11, with talking photo animation, text-to-speech voice cloning, multi-language lip sync and template library for marketing and social media teams.
+  - hits: speech, voice
+- **[aydinjonathan/final-draft-13](https://github.com/aydinjonathan/final-draft-13)** · 7 pts · ★49 · 24.5★/day · NOASSERTION · new ⚠ no-license
+  - Final Draft 13: screenwriting and script formatting software for Windows 10/11, with industry-standard screenplay templates, collaboration and revision tracking, real-time pagination and speech-to-script tools for film and TV writers.
+  - hits: speech, script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-04_
+_Window: since 2026-11-05_
 
-- **[frappe/erpnext](https://github.com/frappe/erpnext)** · 12 pts · ★41874 · 7.4★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
-  - Free and Open Source Enterprise Resource Planning (ERP)
-  - hits: crm
-- **[vikasvardhanv/openexplee](https://github.com/vikasvardhanv/openexplee)** · 9 pts · ★19 · 0.8★/day · MIT · new
-  - The Free & Open-Source, Self-Hosted Alternative to Explee. AI-driven B2B lead discovery, mailbox verification, AI personalization & multi-inbox cold outreach.
-  - hits: outreach
+- **[nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)** · 20 pts · ★11518 · 39.4★/day · MIT · trending
+  - Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
+  - hits: reviews
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-04_
+_Window: since 2026-11-05_
 
-- **[loophalt/seo-agent-tools](https://github.com/loophalt/seo-agent-tools)** · 39 pts · ★35 · 4.4★/day · MIT · new
-  - 14 AI SEO agents + free clickable SEO checker tools — Technical, Schema, Sitemap, On-Page, Meta Tags, Robots.txt, AI Readiness, Images, Local, Backlinks, Competitor, Internal Links, Content Brief and Keyword research. Live on frinjo.me/seo
-  - hits: seo, sitemap, internal link, backlink, keyword research, geo
+- **[neuralinitiative/claude-dnd-skill](https://github.com/neuralinitiative/claude-dnd-skill)** · 4 pts · ★183 · 0.8★/day · AGPL-3.0 · awesome:hesreallyhim/awesome-claude-code ⚠ copyleft:agpl-3.0
+  - Unofficial D&D 5e Dungeon Master for Claude Code — persistent campaigns, full 5e mechanics, and an optional cinematic display companion for your TV
+  - hits: geo
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-01_
+_Window: since 2026-12-02_
 
-- **[e2e-inc/e2e](https://github.com/e2e-inc/e2e)** · 51 pts · ★14756 · 109.3★/day · Apache-2.0 · trending
-  - Next generation e2e testing framework for web and mobile apps.
-  - hits: agent, agentic, automation
-- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** · 48 pts · ★85 · 85.0★/day · MIT · new
-  - AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.
-  - hits: mcp, agent, claude, llm, automation, workflow
-- **[SonicloudTech/mouse-mcp](https://github.com/SonicloudTech/mouse-mcp)** · 45 pts · ★1163 · 25.8★/day · MIT · active
-  - Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。
-  - hits: mcp, agent, automation, voice
-- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · 44 pts · ★132952 · 536.1★/day · MIT · trending
-  - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-  - hits: agent
-- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** · 43 pts · ★158697 · 430.1★/day · MIT · trending
-  - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-  - hits: claude
-- **[sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)** · 40 pts · ★750 · 750.0★/day · Apache-2.0 · new
-  - Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.
-  - hits: agent
-- **[yc-software/qm](https://github.com/yc-software/qm)** · 40 pts · ★16247 · 126.9★/day · MIT · trending
-  - Multiplayer agent harness for teams
-  - hits: agent
-- **[WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame)** · 37 pts · ★5312 · 46.2★/day · Apache-2.0 · trending
-  - The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.
-  - hits: agent, video
-- **[ethanplusai/designtaste](https://github.com/ethanplusai/designtaste)** · 37 pts · ★55 · 55.0★/day · MIT · new
-  - Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.
+- **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** · 52 pts · ★11641 · 75.1★/day · MIT · trending
+  - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.
+  - hits: mcp, agent, claude, llm
+- **[Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)** · 47 pts · ★12196 · 146.9★/day · MIT · trending
+  - Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
+  - hits: agent, claude
+- **[jundot/omlx](https://github.com/jundot/omlx)** · 43 pts · ★24400 · 82.7★/day · Apache-2.0 · trending
+  - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+  - hits: llm, api
+- **[pddamq/ReelFlow](https://github.com/pddamq/ReelFlow)** · 41 pts · ★58 · 58.0★/day · NOASSERTION · new ⚠ no-license
+  - Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu)
+  - hits: mcp, agent, self-hosted, api, video
+- **[framerslab/agentos](https://github.com/framerslab/agentos)** · 40 pts · ★693 · 1.7★/day · Apache-2.0 · active
+  - Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.
+  - hits: agent, agentic, llm, api, voice
+- **[blotato/contentskills](https://github.com/blotato/contentskills)** · 38 pts · ★503 · 35.9★/day · MIT · active
+  - Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.
+  - hits: agent, claude, automation, video, sales
+- **[jdjwi/personal-agent](https://github.com/jdjwi/personal-agent)** · 36 pts · ★64 · 32.0★/day · MIT · new
+  - Self-hosted personal/team AI agent for chat apps (KakaoTalk first), built on Claude
+  - hits: mcp, agent, claude, self-hosted
+- **[wangrongding/wechat-bot](https://github.com/wangrongding/wechat-bot)** · 35 pts · ★11582 · 6.4★/day · MIT · active
+  - 🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community analysis, contact management, and inactive-friend detection.
+  - hits: agent, claude, whatsapp
+- **[apptension/saas-boilerplate](https://github.com/apptension/saas-boilerplate)** · 34 pts · ★3033 · 1.3★/day · MIT · active
+  - SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Focus on essential business logic instead of coding repeatable features!
+  - hits: saas, boilerplate, docker
+- **[awslabs/mcp](https://github.com/awslabs/mcp)** · 33 pts · ★9993 · 16.0★/day · Apache-2.0 · active
+  - Open source MCP Servers for AWS
+  - hits: mcp
+- **[CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community)** · 31 pts · ★209 · 209.0★/day · no license · new ⚠ no-license
+  - Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.
+  - hits: agent, claude, subscription
+- **[flyhero/antumi](https://github.com/flyhero/antumi)** · 31 pts · ★939 · 13.2★/day · Apache-2.0 · trending
+  - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
   - hits: mcp, agent, claude
-- **[poco-ai/poco-claw](https://github.com/poco-ai/poco-claw)** · 37 pts · ★1355 · 4.1★/day · MIT · awesome:alvinreal/awesome-openclaw
-  - A more beautiful and easier-to-use alternative to OpenClaw. It features a nicer Web UI, built-in IM support, a sandboxed runtime and channel-based team collaboration. Under the hood, it is powered by a Claude Code–based agent.
-  - hits: agent, claude, alternative to
-- **[PROROBLOX43/roblox-devkit-ai](https://github.com/PROROBLOX43/roblox-devkit-ai)** · 35 pts · ★53 · 53.0★/day · MIT · new
-  - Claude Code toolkit for building Roblox games: 19 skills, 15 agents, a Luau safety hook and a local MCP server with Studio MCP and Blender workflows.
-  - hits: mcp, agent, claude, workflow
-- **[Beingmogutter/t3code-extended](https://github.com/Beingmogutter/t3code-extended)** · 34 pts · ★208 · 208.0★/day · no license · new ⚠ no-license
-  - Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.
-  - hits: agent, claude, automation
-- **[846652073ab-eng/agent-event-hooks](https://github.com/846652073ab-eng/agent-event-hooks)** · 33 pts · ★61 · 30.5★/day · MIT · new
-  - Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding
-  - hits: mcp, agent, agentic, claude, llm
-- **[FuturixAI-and-Quantum-Works/Bulbula](https://github.com/FuturixAI-and-Quantum-Works/Bulbula)** · 33 pts · ★59 · 59.0★/day · Apache-2.0 · new
-  - Open-source voice AI agents that answer and place real phone calls
-  - hits: agent, voice
-- **[yaojingang/boss-ai](https://github.com/yaojingang/boss-ai)** · 32 pts · ★52 · 17.3★/day · Apache-2.0 · new
-  - BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。
-  - hits: mcp, agent, claude, self-hosted, docker
+- **[hyperbrowserai/HyperAgent](https://github.com/hyperbrowserai/HyperAgent)** · 31 pts · ★1631 · 2.7★/day · NOASSERTION · active ⚠ no-license
+  - AI Browser Automation
+  - hits: agent, llm, automation, browser
+- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** · 30 pts · ★137541 · 100.7★/day · MIT · trending ⚠ pipe-to-shell installer
+  - LLM inference in C/C++
+  - hits: llm
+- **[Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)** · 30 pts · ★577 · 24.0★/day · MIT · active
+  - An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
+  - hits: agent, claude, voice
