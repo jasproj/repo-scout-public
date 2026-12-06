@@ -1,92 +1,94 @@
-# Repo Scout — 2026-12-05
+# Repo Scout — 2026-12-06
 
-Window: since 2026-12-02 (niche profiles wider, see each section) · queries 164 · raw 562 · trending 49 · awesome-list adds 10 · new scored 121 · clones dropped 0 · lure READMEs dropped 12
+Window: since 2026-12-03 (niche profiles wider, see each section) · queries 164 · raw 549 · trending 55 · awesome-list adds 2 · new scored 108 · clones dropped 0 · lure READMEs dropped 12
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-05_
+_Window: since 2026-11-06_
 
-- **[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** · 27 pts · ★16971 · 70.1★/day · MIT · trending
-  - Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pat
-  - hits: obs
-- **[GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp)** · 18 pts · ★1018 · 13.6★/day · no license · trending ⚠ no-license
-  - Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.
-  - hits: script
-- **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** · 13 pts · ★3190 · 13.7★/day · MIT · trending
-  - Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
-  - hits: script
-- **[CesiumGS/cesium](https://github.com/CesiumGS/cesium)** · 11 pts · ★16017 · 3.0★/day · Apache-2.0 · trending
-  - An open-source JavaScript library for world-class 3D globes and maps :earth_americas:
-  - hits: script
-- **[bitpatchsouth07/wondershare-virbo-pro](https://github.com/bitpatchsouth07/wondershare-virbo-pro)** · 11 pts · ★49 · 24.5★/day · NOASSERTION · new ⚠ no-license
-  - Wondershare Virbo Pro: AI avatar video generator for Windows 10/11, with talking photo animation, text-to-speech voice cloning, multi-language lip sync and template library for marketing and social media teams.
+- **[suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet)** · 25 pts · ★94 · 94.0★/day · Apache-2.0 · new
+  - Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement
   - hits: speech, voice
-- **[aydinjonathan/final-draft-13](https://github.com/aydinjonathan/final-draft-13)** · 7 pts · ★49 · 24.5★/day · NOASSERTION · new ⚠ no-license
-  - Final Draft 13: screenwriting and script formatting software for Windows 10/11, with industry-standard screenplay templates, collaboration and revision tracking, real-time pagination and speech-to-script tools for film and TV writers.
-  - hits: speech, script
+- **[krillinai/OpenCreator](https://github.com/krillinai/OpenCreator)** · 23 pts · ★14892 · 20.7★/day · Apache-2.0 · trending
+  - Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
+  - hits: script
+- **[eslint/eslint](https://github.com/eslint/eslint)** · 13 pts · ★27695 · 5.6★/day · MIT · trending
+  - Find and fix problems in your JavaScript code.
+  - hits: script
+- **[node-red/node-red](https://github.com/node-red/node-red)** · 11 pts · ★23951 · 4.9★/day · Apache-2.0 · trending
+  - Low-code programming for event-driven applications
+  - hits: script
+- **[ever-co/gauzy](https://github.com/ever-co/gauzy)** · 11 pts · ★8928 · 3.3★/day · AGPL-3.0 · awesome:awesome-selfhosted/awesome-selfhosted ⚠ copyleft:agpl-3.0
+  - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co
+  - hits: voice
+- **[4ian/GDevelop](https://github.com/4ian/GDevelop)** · 9 pts · ★29700 · 6.5★/day · NOASSERTION · trending ⚠ no-license
+  - 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
+  - hits: script
+- **[Priyanshu-byte-coder/devtrack](https://github.com/Priyanshu-byte-coder/devtrack)** · 8 pts · ★390 · 1.9★/day · MIT · trending
+  - Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.
+  - hits: script
+- **[ever-co/traduora](https://github.com/ever-co/traduora)** · 7 pts · ★2138 · 0.8★/day · AGPL-3.0 · awesome:awesome-selfhosted/awesome-selfhosted ⚠ copyleft:agpl-3.0
+  - Ever® Traduora™ - Open Translation Management Platform - https://traduora.co
+  - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-05_
+_Window: since 2026-11-06_
 
-- **[nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)** · 20 pts · ★11518 · 39.4★/day · MIT · trending
-  - Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
-  - hits: reviews
+_No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-05_
+_Window: since 2026-11-06_
 
-- **[neuralinitiative/claude-dnd-skill](https://github.com/neuralinitiative/claude-dnd-skill)** · 4 pts · ★183 · 0.8★/day · AGPL-3.0 · awesome:hesreallyhim/awesome-claude-code ⚠ copyleft:agpl-3.0
-  - Unofficial D&D 5e Dungeon Master for Claude Code — persistent campaigns, full 5e mechanics, and an optional cinematic display companion for your TV
-  - hits: geo
+_No new candidates._
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-02_
+_Window: since 2026-12-03_
 
-- **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** · 52 pts · ★11641 · 75.1★/day · MIT · trending
-  - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.
-  - hits: mcp, agent, claude, llm
-- **[Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)** · 47 pts · ★12196 · 146.9★/day · MIT · trending
-  - Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
+- **[synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield)** · 51 pts · ★76 · 38.0★/day · MIT · new
+  - Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.
+  - hits: mcp, agent, self-hosted, alternative to, open-source alternative, api, video
+- **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · 47 pts · ★31884 · 119.4★/day · Apache-2.0 · trending
+  - Make Any Website into CLI & Use your logged-in browser by AI agent. 
+  - hits: agent, automation, browser
+- **[ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)** · 40 pts · ★41118 · 57.4★/day · MIT · trending
+  - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, a
+  - hits: agent
+- **[opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm)** · 38 pts · ★3534 · 153.7★/day · MIT · active
+  - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+  - hits: llm, self-hosted, api
+- **[Labs64/laravel-boilerplate](https://github.com/Labs64/laravel-boilerplate)** · 35 pts · ★926 · 0.3★/day · MIT · active
+  - Laravel starter for your application and its portal: accounts, admin area, roles, CRUD screens and guided tours, with optional NetLicensing membership management
+  - hits: saas, boilerplate, starter, subscription, docker
+- **[deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills)** · 34 pts · ★8284 · 27.2★/day · NOASSERTION · active ⚠ no-license
+  - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
   - hits: agent, claude
-- **[jundot/omlx](https://github.com/jundot/omlx)** · 43 pts · ★24400 · 82.7★/day · Apache-2.0 · trending
-  - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-  - hits: llm, api
-- **[pddamq/ReelFlow](https://github.com/pddamq/ReelFlow)** · 41 pts · ★58 · 58.0★/day · NOASSERTION · new ⚠ no-license
-  - Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu)
-  - hits: mcp, agent, self-hosted, api, video
-- **[framerslab/agentos](https://github.com/framerslab/agentos)** · 40 pts · ★693 · 1.7★/day · Apache-2.0 · active
-  - Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.
-  - hits: agent, agentic, llm, api, voice
-- **[blotato/contentskills](https://github.com/blotato/contentskills)** · 38 pts · ★503 · 35.9★/day · MIT · active
-  - Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.
-  - hits: agent, claude, automation, video, sales
-- **[jdjwi/personal-agent](https://github.com/jdjwi/personal-agent)** · 36 pts · ★64 · 32.0★/day · MIT · new
-  - Self-hosted personal/team AI agent for chat apps (KakaoTalk first), built on Claude
-  - hits: mcp, agent, claude, self-hosted
-- **[wangrongding/wechat-bot](https://github.com/wangrongding/wechat-bot)** · 35 pts · ★11582 · 6.4★/day · MIT · active
-  - 🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community analysis, contact management, and inactive-friend detection.
-  - hits: agent, claude, whatsapp
-- **[apptension/saas-boilerplate](https://github.com/apptension/saas-boilerplate)** · 34 pts · ★3033 · 1.3★/day · MIT · active
-  - SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Focus on essential business logic instead of coding repeatable features!
-  - hits: saas, boilerplate, docker
-- **[awslabs/mcp](https://github.com/awslabs/mcp)** · 33 pts · ★9993 · 16.0★/day · Apache-2.0 · active
-  - Open source MCP Servers for AWS
-  - hits: mcp
-- **[CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community)** · 31 pts · ★209 · 209.0★/day · no license · new ⚠ no-license
-  - Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.
-  - hits: agent, claude, subscription
-- **[flyhero/antumi](https://github.com/flyhero/antumi)** · 31 pts · ★939 · 13.2★/day · Apache-2.0 · trending
-  - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
-  - hits: mcp, agent, claude
-- **[hyperbrowserai/HyperAgent](https://github.com/hyperbrowserai/HyperAgent)** · 31 pts · ★1631 · 2.7★/day · NOASSERTION · active ⚠ no-license
-  - AI Browser Automation
-  - hits: agent, llm, automation, browser
-- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** · 30 pts · ★137541 · 100.7★/day · MIT · trending ⚠ pipe-to-shell installer
-  - LLM inference in C/C++
-  - hits: llm
-- **[Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)** · 30 pts · ★577 · 24.0★/day · MIT · active
-  - An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
-  - hits: agent, claude, voice
+- **[agnogad/ohmyrust](https://github.com/agnogad/ohmyrust)** · 30 pts · ★148 · 148.0★/day · MIT · new
+  - AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+  - hits: agent, claude
+- **[Bytedesk/bytedesk](https://github.com/Bytedesk/bytedesk)** · 30 pts · ★542 · 0.5★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - Open Souce customer service Agent，alternative to sierra
+  - hits: agent, alternative to, whatsapp
+- **[thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist)** · 30 pts · ★74944 · 22.5★/day · MIT · active
+  - 🗂 The essential checklist for modern web development, for humans and AI agents
+  - hits: agent
+- **[minpeter/agent-iphone](https://github.com/minpeter/agent-iphone)** · 29 pts · ★147 · 73.5★/day · no license · new ⚠ no-license
+  - Let AI agents control a real iPhone from Linux. Read the screen, tap buttons, and type text over USB or Wi-Fi with the CLI or MCP server.
+  - hits: mcp, agent
+- **[Eas00000n/persona-loop](https://github.com/Eas00000n/persona-loop)** · 28 pts · ★74 · 74.0★/day · MIT · new
+  - 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.
+  - hits: agent, claude, llm
+- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** · 27 pts · ★7025 · 49.8★/day · MIT · trending
+  - Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+  - hits: agent
+- **[zahT3/china](https://github.com/zahT3/china)** · 26 pts · ★135 · 67.5★/day · MIT · new
+  - 全网百万人看过的爆款中国宣传片《China》是如何用 Claude Code 制作的？代码、提示词、工作记录和工作流全部开源，可以用自己的 agent 复刻。How 《China》, a viral film seen by over a million people, was made with Claude Code.
+  - hits: agent, claude
+- **[henrydaum/second-brain](https://github.com/henrydaum/second-brain)** · 26 pts · ★693 · 1.6★/day · no license · active ⚠ no-license
+  - Second Brain is an agentic framework that acts as an operating system, using local file intelligence, workflow automation, and LLMs to complete tasks and communicate over multiple modalities and messaging platforms.
+  - hits: agent, agentic, llm, automation, workflow
+- **[sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills)** · 26 pts · ★123 · 123.0★/day · NOASSERTION · new ⚠ no-license
+  - 喂鱼的 AI 剪辑 Skills：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
+  - hits: claude, video
