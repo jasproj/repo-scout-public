@@ -1,99 +1,102 @@
-# Repo Scout — 2026-12-08
+# Repo Scout — 2026-12-10
 
-Window: since 2026-12-05 (niche profiles wider, see each section) · queries 164 · raw 544 · trending 66 · awesome-list adds 3 · new scored 112 · clones dropped 0 · lure READMEs dropped 13
+Window: since 2026-12-07 (niche profiles wider, see each section) · queries 164 · raw 537 · trending 65 · awesome-list adds 3 · new scored 109 · clones dropped 0 · lure READMEs dropped 13
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-08_
+_Window: since 2026-11-10_
 
-- **[avenuestaffflex/Voice-Mod-Portable](https://github.com/avenuestaffflex/Voice-Mod-Portable)** · 21 pts · ★100 · 100.0★/day · no license · new ⚠ no-license
-  - Voice Mod Portable brings voice modification to 64-bit Windows.
-  - hits: speech, voice
-- **[AvenueDamselBarrow/Voice-Mod](https://github.com/AvenueDamselBarrow/Voice-Mod)** · 21 pts · ★100 · 100.0★/day · no license · new ⚠ no-license
-  - Voice Mod is a portable voice modification project for 64-bit Windows.
-  - hits: speech, voice
-- **[TanStack/query](https://github.com/TanStack/query)** · 15 pts · ★50893 · 19.2★/day · MIT · trending
-  - 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
+- **[AienTech/dossier](https://github.com/AienTech/dossier)** · 23 pts · ★5718 · 84.1★/day · AGPL-3.0 · trending ⚠ copyleft:agpl-3.0
+  - A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
   - hits: script
-- **[prettier/prettier](https://github.com/prettier/prettier)** · 13 pts · ★52639 · 14.4★/day · MIT · trending
-  - Prettier is an opinionated code formatter.
-  - hits: script
-- **[chartjs/Chart.js](https://github.com/chartjs/Chart.js)** · 13 pts · ★67871 · 13.5★/day · MIT · trending
-  - Simple HTML5 Charts using the <canvas> tag
-  - hits: script
-- **[nrwl/nx](https://github.com/nrwl/nx)** · 12 pts · ★29520 · 8.7★/day · MIT · trending
-  - The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.
-  - hits: script
-- **[elastic/kibana](https://github.com/elastic/kibana)** · 9 pts · ★21418 · 4.2★/day · NOASSERTION · trending ⚠ no-license
-  - Your window into all of your data
+- **[Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)** · 17 pts · ★4352 · 20.5★/day · MIT · trending
+  - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
   - hits: obs
-- **[HIIIOCG/Yugodo-Live](https://github.com/HIIIOCG/Yugodo-Live)** · 3 pts · ★1 · 0.2★/day · MIT · awesome:punkpeye/awesome-mcp-servers
-  - Rust-based 3D VTuber engine. Tell your AI one sentence and your VRM avatar is ready to stream: iPhone / webcam face tracking, Spout output.
-  - hits: obs
-- **[armanalabsai/arlcoin.io](https://github.com/armanalabsai/arlcoin.io)** · 3 pts · ★2 · 0.0★/day · Apache-2.0 · awesome:punkpeye/awesome-mcp-servers
-  - ARL Protocol: verification and escrow for AI agents on Base. Staked validators re-run the work and sign the verdict; funds move only when it checks out. Contracts, SDKs (TypeScript, Python, n8n), MCP server for LangChain, CrewAI, Microsoft Agent Framework, Google ADK and more.
+- **[agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael)** · 17 pts · ★1215 · 14.1★/day · MIT · trending
+  - A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents
+  - hits: script
+- **[microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)** · 14 pts · ★97289 · 43.8★/day · MIT · trending ⚠ pattern:tutorial
+  - 24 Lessons, 12 Weeks, Get Started as a Web Developer
+  - hits: script
+- **[AmphionTeam/AmphionLive](https://github.com/AmphionTeam/AmphionLive)** · 13 pts · ★118 · 4.2★/day · Apache-2.0 · new
+  - AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness.
+  - hits: speech, voice
+- **[Meshkati/hammseda](https://github.com/Meshkati/hammseda)** · 12 pts · ★31 · 2.8★/day · MIT · new
+  - هم‌صدا (Hammseda): crowdsourcing an open Persian–English code-switching speech dataset for ASR. Read a prompt, record, validate; approved clips are published on Hugging Face under CC-BY 4.0.
+  - hits: speech, whisper
+- **[pandaGaume/mcp-broker](https://github.com/pandaGaume/mcp-broker)** · 2 pts · ★1 · 0.0★/day · Apache-2.0 · awesome:punkpeye/awesome-mcp-servers
+  - One host and one port for many MCP servers: browsers, devices, simulators and stdio tools.
+  - hits: script
+- **[arvindrk/us-gov-public-data](https://github.com/arvindrk/us-gov-public-data)** · 2 pts · ★0 · 0.0★/day · MIT · awesome:punkpeye/awesome-mcp-servers
+  - Free hosted MCP server for 40+ U.S. government data APIs at mcp.us-public-data.org. No install, no keys. 350+ tools for Treasury, FRED, BLS, Census, Congress, FEC, SEC, FDA, CDC and more, plus a typed TypeScript SDK and self-hosting.
+  - hits: script
+- **[cipherandrowhq/vernot-protocol](https://github.com/cipherandrowhq/vernot-protocol)** · 1 pts · ★1 · 0.5★/day · Apache-2.0 · awesome:punkpeye/awesome-mcp-servers
+  - Signed, optionally encrypted messages for AI agents. Post-quantum by default (ML-DSA, X-Wing). Spec, TypeScript and Python SDKs, test vectors.
   - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-08_
-
-- **[pigontech/inkvoice](https://github.com/pigontech/inkvoice)** · 7 pts · ★151 · 0.8★/day · MIT · active
-  - Self-hostable open-source invoicing for freelancers & small teams; invoices, online payments, expenses, multi-currency & reports.
-  - hits: invoice
-
-## Wander Network / KWST / WTPA tour-affiliate sites
-
-_Window: since 2026-11-08_
+_Window: since 2026-11-10_
 
 _No new candidates._
 
+## Wander Network / KWST / WTPA tour-affiliate sites
+
+_Window: since 2026-11-10_
+
+- **[burnszilla/burns-gsc](https://github.com/burnszilla/burns-gsc)** · 42 pts · ★31 · 15.5★/day · MIT · new
+  - The Ultimate Google Search Console MCP Connector. Adds GA4, Bing and Core Web Vitals; every answer states its coverage. Local or self-hosted.
+  - hits: seo, search console, gsc, indexing, sitemap, core web vitals
+- **[thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing)** · 27 pts · ★237 · 0.8★/day · MIT · active
+  - 57 open-source Claude Code skills for marketers: scored Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO and AEO/GEO audits. Agent Skills format; works with Cursor, Copilot, Gemini CLI.
+  - hits: seo, geo
+
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-05_
+_Window: since 2026-12-07_
 
-- **[HG-ha/MTools](https://github.com/HG-ha/MTools)** · 39 pts · ★1397 · 3.4★/day · MIT · active
-  - All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Image/Video/Audio), OpenAI/Ollama API & MCP server. | 全能离线桌面工具箱：160+ 实用工具、本地全模态 GPU AI 与 Agent 友好 MCP 服务。
-  - hits: mcp, agent, llm, api, voice, video
-- **[kaomei/explainer-video](https://github.com/kaomei/explainer-video)** · 39 pts · ★117 · 58.5★/day · MIT · new
-  - Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.
-  - hits: agent, claude, api, video
-- **[AdhaRafi/antigravity-mcp-starter-pack](https://github.com/AdhaRafi/antigravity-mcp-starter-pack)** · 37 pts · ★89 · 89.0★/day · MIT · new
-  - Curated Antigravity MCP Servers, Plugins & Skills Starter Pack (Bahasa Indonesia) — template konfigurasi bersih + panduan fungsi tiap MCP
-  - hits: mcp, starter
-- **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** · 36 pts · ★115 · 115.0★/day · MIT · new
-  - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-  - hits: agent, claude, llm, automation
-- **[Justin-sky/experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill)** · 36 pts · ★83 · 83.0★/day · MIT · new
-  - The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** · 48 pts · ★68354 · 168.4★/day · MIT · trending
+  - Hindsight: Agent Memory That Learns
+  - hits: agent, agentic
+- **[mirabase/mirabase](https://github.com/mirabase/mirabase)** · 42 pts · ★70 · 23.3★/day · Apache-2.0 · new
+  - Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.
+  - hits: mcp, agent, agentic, claude, llm, self-hosted
+- **[QuarkLocksmithDetect/AI-Engineering-Lab](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab)** · 41 pts · ★118 · 118.0★/day · no license · new ⚠ no-license, pattern:tutorial
+  - AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.
+  - hits: mcp, agent, agentic, llm, voice
+- **[raingracklegive/AI-Engineering-Workshop](https://github.com/raingracklegive/AI-Engineering-Workshop)** · 41 pts · ★116 · 116.0★/day · no license · new ⚠ no-license, pattern:tutorial
+  - AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.
+  - hits: mcp, agent, agentic, llm, voice
+- **[rush86999/atom](https://github.com/rush86999/atom)** · 38 pts · ★914 · 0.6★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - Self-hosted AI agents and workflow automation for business operations. Teach your rules, review sources, and approve actions.
+  - hits: agent, agentic, automation, workflow, self-hosted
+- **[monid-ai/monid](https://github.com/monid-ai/monid)** · 37 pts · ★6875 · 64.9★/day · MIT · trending
+  - Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8
+  - hits: agent
+- **[23blocks-OS/ai-maestro](https://github.com/23blocks-OS/ai-maestro)** · 36 pts · ★871 · 2.0★/day · MIT · active ⚠ pipe-to-shell installer
+  - Run a company of AI agents and people, from anywhere. Agents with memory, an inbox and a schedule, across your computers and your phone. Claude Code, Codex, Grok Build or any terminal agent.
+  - hits: agent, agentic, claude
+- **[BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)** · 33 pts · ★3920 · 28.2★/day · LGPL-3.0 · trending ⚠ copyleft:lgpl-3.0
+  - Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。
   - hits: agent, claude
-- **[Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools)** · 36 pts · ★1414 · 1.0★/day · MIT · active
-  - Your AI Game Dev Hub. The ultimate resource hub for AI-powered game development tools. Discover cutting-edge LLMs, World Model, Agent, Code, Image, Texture, Shader, 3D Model, Animation, Video, Audio, Music, Singing Voice and Analytics. 🔥
-  - hits: agent, llm, voice, video
-- **[georgi/dsp-for-vibecoders](https://github.com/georgi/dsp-for-vibecoders)** · 33 pts · ★116 · 116.0★/day · MIT · new
-  - DSP for Vibecoders: Engineering Real-Time Audio Software with AI Coding Agents (44-page manual, PDF + LaTeX + Markdown)
-  - hits: agent
-- **[onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)** · 33 pts · ★33721 · 25.5★/day · NOASSERTION · active ⚠ no-license
-  - Open Source AI Platform - AI Chat with advanced features that works with every LLM
-  - hits: llm, self-hosted
-- **[GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)** · 32 pts · ★16412 · 24.8★/day · MIT · active
-  - MCP server to provide Figma layout information to AI coding agents like Cursor
-  - hits: mcp, agent
-- **[intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)** · 32 pts · ★4731 · 4.0★/day · NOASSERTION · active ⚠ no-license
-  - CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance & Audit, TPRM, BIA, Privacy, and Reporting. It supports 200+ global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA, GDPR, HIPAA, CMMC, and more.
-  - hits: mcp, llm, automation
-- **[zavora-ai/adk-rust](https://github.com/zavora-ai/adk-rust)** · 32 pts · ★794 · 2.1★/day · Apache-2.0 · active
-  - Rust Agent Development Kit (ADK-Rust): Build AI agents in Rust with modular components for models, tools, memory, realtime voice, and more. ADK-Rust is a flexible framework for developing AI agents with simplicity and power. Model-agnostic, deployment-agnostic, optimized for frontier AI models. Incl
-  - hits: agent, voice
-- **[sarwarner/dark-social-attribution](https://github.com/sarwarner/dark-social-attribution)** · 30 pts · ★251 · 83.7★/day · Unlicense · new
-  - A Claude Code Skill that reconstructs unattributed ("dark social") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.
-  - hits: claude
-- **[withastro/flue](https://github.com/withastro/flue)** · 30 pts · ★8730 · 28.7★/day · Apache-2.0 · active
-  - The sandbox agent framework.
-  - hits: agent
-- **[felipebossolani/roadmap-engenharia-ia](https://github.com/felipebossolani/roadmap-engenharia-ia)** · 30 pts · ★82 · 82.0★/day · NOASSERTION · new ⚠ no-license
-  - Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa
+- **[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** · 32 pts · ★19578 · 27.0★/day · MIT · trending
+  - Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
+  - hits: llm, video
+- **[tong-io/tongflow](https://github.com/tong-io/tongflow)** · 32 pts · ★1050 · 4.3★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - Agent-Human-Friendly, Modality-First, Enterprise-Level GenAI Workflow Platform
+  - hits: agent, workflow, voice, video
+- **[fiendpelicanmarch/OllamaDesktop](https://github.com/fiendpelicanmarch/OllamaDesktop)** · 31 pts · ★592 · 592.0★/day · MIT · new
+  - Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.
+  - hits: llm
+- **[MayorBurst81/TanStack-AI-Toolkit](https://github.com/MayorBurst81/TanStack-AI-Toolkit)** · 28 pts · ★116 · 116.0★/day · no license · new ⚠ no-license
+  - TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.
   - hits: agent, llm
-- **[u14app/neo-chat](https://github.com/u14app/neo-chat)** · 28 pts · ★1884 · 1.7★/day · MIT · active
-  - A local-first AI chat workspace for models, agents, skills, plugins, search, RAG, voice, memory, and artifacts.
-  - hits: agent, voice
+- **[Manevoappraise/TanStack-AI-SDK](https://github.com/Manevoappraise/TanStack-AI-SDK)** · 28 pts · ★116 · 116.0★/day · no license · new ⚠ no-license
+  - TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.
+  - hits: agent, llm
+- **[OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB)** · 28 pts · ★28394 · 22.4★/day · NOASSERTION · active ⚠ no-license
+  - Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, manage data, edit and run SQL, and use your own AI model to generate, explain, and optimize queries. Available on desktop, web, Docker, and CLI, 
+  - hits: mcp, llm, docker
+- **[KylonAI/self-driving-seo](https://github.com/KylonAI/self-driving-seo)** · 25 pts · ★63 · 31.5★/day · MIT · new
+  - An open-source SEO loop run by AI agents: Find, Draft, You publish, Watch. Packaged as Skills, scripts, and Automation templates for Kylon, Claude Code, or Codex.
+  - hits: agent, claude, automation
