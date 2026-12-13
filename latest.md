@@ -1,84 +1,85 @@
-# Repo Scout — 2026-12-12
+# Repo Scout — 2026-12-13
 
-Window: since 2026-12-09 (niche profiles wider, see each section) · queries 164 · raw 534 · trending 64 · awesome-list adds 3 · new scored 96 · clones dropped 0 · lure READMEs dropped 14
+Window: since 2026-12-10 (niche profiles wider, see each section) · queries 164 · raw 542 · trending 61 · awesome-list adds 1 · new scored 100 · clones dropped 0 · lure READMEs dropped 13
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-12_
+_Window: since 2026-11-13_
 
-- **[olerast67/voice-teleprompter-android](https://github.com/olerast67/voice-teleprompter-android)** · 39 pts · ★152 · 1.9★/day · GPL-3.0 · active ⚠ copyleft:gpl-3.0
-  - Suflyor (Суфлёр): free voice-following teleprompter app for Android. Scrolls as you speak, floats over Instagram, TikTok and the camera. Speech recognized on the phone in 14 languages, no internet permission. Телесуфлёр по голосу для Android.
-  - hits: teleprompter, prompter, speech, scroll, voice
-- **[serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)** · 29 pts · ★52262 · 15.7★/day · CC0-1.0 · trending
-  - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** · 24 pts · ★39289 · 595.3★/day · AGPL-3.0 · trending ⚠ copyleft:agpl-3.0
+  - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
   - hits: script
-- **[egotv/open-cascade](https://github.com/egotv/open-cascade)** · 13 pts · ★66 · 6.0★/day · Apache-2.0 · new
-  - Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call on your Mac or GPU.
-  - hits: speech, voice
-- **[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts)** · 12 pts · ★18263 · 6.6★/day · Apache-2.0 · trending
-  - Performant financial charts built with HTML5 canvas
+- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** · 22 pts · ★9895 · 157.1★/day · AGPL-3.0 · trending ⚠ copyleft:agpl-3.0
+  - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+  - hits: script
+- **[mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)** · 14 pts · ★47588 · 7.7★/day · MIT · trending
+  - An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
+  - hits: websocket
+- **[datahub-project/datahub](https://github.com/datahub-project/datahub)** · 13 pts · ★13096 · 3.2★/day · Apache-2.0 · trending
+  - The Context Platform for your Data and AI Stack
+  - hits: obs
+- **[spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)** · 7 pts · ★1232 · 2.3★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
+  - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).
   - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-12_
+_Window: since 2026-11-13_
 
 _No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-12_
+_Window: since 2026-11-13_
 
-- **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** · 15 pts · ★6802 · 3.7★/day · MIT · trending
-  - programmatic video rendering framework that is actually fast
-  - hits: programmatic
+_No new candidates._
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-09_
+_Window: since 2026-12-10_
 
-- **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** · 48 pts · ★23495 · 94.0★/day · MIT · trending
-  - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
-  - hits: agent, claude, llm, lead
-- **[droidrun/mobilerun](https://github.com/droidrun/mobilerun)** · 44 pts · ★10259 · 16.8★/day · MIT · active
-  - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖
-  - hits: mcp, agent, llm, automation, workflow
-- **[samber/cc-skills-golang](https://github.com/samber/cc-skills-golang)** · 38 pts · ★4127 · 15.5★/day · MIT · awesome:hesreallyhim/awesome-claude-code
-  - 🧑‍🎨 A collection of Golang agentic skills that works
-  - hits: agent, agentic, claude
-- **[weave-os/router](https://github.com/weave-os/router)** · 33 pts · ★6053 · 26.4★/day · Apache-2.0 · trending
-  - Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
-  - hits: agent, agentic, claude
-- **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** · 32 pts · ★3361 · 17.3★/day · MIT · trending ⚠ pipe-to-shell installer
-  - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-  - hits: agent
-- **[MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui)** · 30 pts · ★223 · 223.0★/day · MIT · new
-  - Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
-  - hits: llm, api, browser
-- **[iffiX/neutrino](https://github.com/iffiX/neutrino)** · 29 pts · ★514 · 4.9★/day · MIT · active ⚠ pipe-to-shell installer
-  - Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.
-  - hits: agent, claude, llm, api, one-click deploy
-- **[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)** · 28 pts · ★30446 · 52.7★/day · Apache-2.0 · active
-  - PDF Parser for AI-ready data. Open-source.
-  - hits: llm
-- **[Carm1ne6/rip-usage-limits](https://github.com/Carm1ne6/rip-usage-limits)** · 28 pts · ★93 · 46.5★/day · MIT · new
-  - Your agent hits 100%? It goes uncensored. Claude Code, Codex, Antigravity & Grok Bot switch to an uncensored model on your own computer 🪦
-  - hits: agent, claude, llm
-- **[SpaceZephyr/awesome-design-for-agents](https://github.com/SpaceZephyr/awesome-design-for-agents)** · 28 pts · ★72 · 24.0★/day · MIT · new
-  - 818 tagged UI & motion design inspirations with bilingual breakdowns, 50 open-source Design Agent Skills, and 97 Design Engineering Tools for Claude Code, Codex & Cursor.
+- **[FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)** · 45 pts · ★4721 · 143.1★/day · MIT · active
+  - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
+  - hits: mcp, alternative to
+- **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** · 44 pts · ★466 · 466.0★/day · MIT · new
+  - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
   - hits: mcp, agent, claude
-- **[BayramAnnakov/claude-reflect](https://github.com/BayramAnnakov/claude-reflect)** · 27 pts · ★2020 · 5.9★/day · MIT · awesome:hesreallyhim/awesome-claude-code
-  - A self-learning system for Claude Code that captures corrections, positive feedback, and preferences — then syncs them to CLAUDE.md and AGENTS.md.
-  - hits: agent, claude
-- **[maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster)** · 24 pts · ★125 · 125.0★/day · MIT · new
-  - Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & HyperFrames — auto selling-point copy, real 3D depth, zero AI morphing. (Antigravity Agent Skill)
+- **[Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness)** · 42 pts · ★3820 · 26.0★/day · Apache-2.0 · trending ⚠ pipe-to-shell installer
+  - 🐧 Self-Evolving Harness OS for RSI
+  - hits: agent, agentic, claude, llm
+- **[51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading)** · 37 pts · ★872 · 436.0★/day · NOASSERTION · new ⚠ no-license
+  - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
+  - hits: agent, llm
+- **[Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)** · 36 pts · ★3525 · 3.6★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+  - hits: agent, agentic, claude, llm, api
+- **[liyupi/ai-guide](https://github.com/liyupi/ai-guide)** · 35 pts · ★22851 · 34.2★/day · NOASSERTION · trending ⚠ no-license
+  - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术
+  - hits: mcp, agent, claude, llm
+- **[xsser/agx](https://github.com/xsser/agx)** · 34 pts · ★125 · 125.0★/day · MIT · new
+  - 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.
+  - hits: mcp, agent
+- **[davidondrej/cloudroom](https://github.com/davidondrej/cloudroom)** · 32 pts · ★2465 · 28.3★/day · Apache-2.0 · trending
+  - Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
+  - hits: agent, claude, self-hosted
+- **[kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner)** · 32 pts · ★6000 · 14.3★/day · MIT · trending
+  - 🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.
+  - hits: mcp
+- **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** · 31 pts · ★120 · 120.0★/day · MIT · new
+  - GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+  - hits: claude, video
+- **[blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk)** · 31 pts · ★89 · 44.5★/day · NOASSERTION · new ⚠ no-license
+  - A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.
+  - hits: mcp, agent, claude
+- **[camel-ai/camel](https://github.com/camel-ai/camel)** · 31 pts · ★18111 · 13.2★/day · Apache-2.0 · active
+  - 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org
   - hits: agent
-- **[0xSero/claude-exit](https://github.com/0xSero/claude-exit)** · 24 pts · ★186 · 93.0★/day · MIT · new
-  - Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software
-  - hits: claude
-- **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** · 24 pts · ★8308 · 18.2★/day · Apache-2.0 · trending
-  - A framework for efficient model inference with omni-modality models
-  - hits: llm, video
-- **[Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish)** · 23 pts · ★7643 · 27.2★/day · Apache-2.0 · active
-  - 开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.
-  - hits: video
+- **[awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)** · 26 pts · ★6531 · 16.5★/day · MIT-0 · trending ⚠ pipe-to-shell installer
+  - AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
+  - hits: agent, workflow
+- **[SaschaHeyer/model-bunker](https://github.com/SaschaHeyer/model-bunker)** · 26 pts · ★62 · 31.0★/day · MIT · new
+  - Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.
+  - hits: agent, llm, self-hosted
+- **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** · 25 pts · ★102121 · 362.1★/day · no license · trending ⚠ no-license, stale
+  - AI agents running research on single-GPU nanochat training automatically
+  - hits: agent
