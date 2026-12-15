@@ -1,88 +1,96 @@
-# Repo Scout — 2026-12-14
+# Repo Scout — 2026-12-15
 
-Window: since 2026-12-11 (niche profiles wider, see each section) · queries 164 · raw 531 · trending 57 · awesome-list adds 5 · new scored 93 · clones dropped 0 · lure READMEs dropped 13
+Window: since 2026-12-12 (niche profiles wider, see each section) · queries 164 · raw 549 · trending 67 · awesome-list adds 1 · new scored 113 · clones dropped 0 · lure READMEs dropped 14
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-14_
+_Window: since 2026-11-15_
 
-- **[mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile)** · 19 pts · ★26889 · 22.6★/day · NOASSERTION · awesome:awesome-selfhosted/awesome-selfhosted ⚠ no-license
-  - Distribute and run LLMs with a single file.
+- **[nexmoe/VidBee](https://github.com/nexmoe/VidBee)** · 32 pts · ★11335 · 27.1★/day · MIT · trending
+  - Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.
+  - hits: speech, whisper, script
+- **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** · 28 pts · ★10119 · 112.4★/day · MIT · trending
+  - Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
+  - hits: script
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · 22 pts · ★158023 · 47.7★/day · Apache-2.0 · trending
+  - Display and control your Android device
+  - hits: mirror
+- **[logicfreegood705/tal-pha](https://github.com/logicfreegood705/tal-pha)** · 12 pts · ★58 · 58.0★/day · NOASSERTION · new ⚠ no-license, pattern:tutorial
+  - Generates synthetic speech from text with voice cloning and multi-speaker support in the Windows app Tal Pha.
+  - hits: speech, voice
+- **[gameplay2842008-ux/so-vits-svc-desktop-utility](https://github.com/gameplay2842008-ux/so-vits-svc-desktop-utility)** · 11 pts · ★139 · 27.8★/day · no license · new ⚠ no-license
+  - Convert source vocals into target voices while preserving pitch and intonation.
+  - hits: speech, voice
+- **[franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant)** · 9 pts · ★2132 · 1.4★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
+  - The Ultimate Chess Toolkit
+  - hits: obs
+- **[skozlov81/plogue-chipspeech](https://github.com/skozlov81/plogue-chipspeech)** · 8 pts · ★54 · 54.0★/day · NOASSERTION · new ⚠ no-license, pattern:tutorial
+  - Plogue Chipspeech; speech synthesis plugin for the Windows desktop; vintage speech chip emulation, phoneme sequencing and vocal formant editing. Sound designers and retro vocal producers.
   - hits: speech
-- **[heynomads/twelve-tts](https://github.com/heynomads/twelve-tts)** · 17 pts · ★48 · 6.9★/day · Apache-2.0 · new
-  - Long-form speech in any voice: describe it, clone it, or invent it in 31 languages. Open weights, every take checked, ~35 cents per hour of speech.
+- **[BlueQuietRain/u-he-diva](https://github.com/BlueQuietRain/u-he-diva)** · 4 pts · ★47 · 23.5★/day · NOASSERTION · new ⚠ no-license, pattern:tutorial
+  - U He Diva; speech synthesis voice plugin for the Windows desktop; vocal formant control, pitch and vibrato shaping, multilingual phoneme sets. Singers and voice designers.
   - hits: speech, voice
-- **[neomjs/neo](https://github.com/neomjs/neo)** · 14 pts · ★3348 · 1.3★/day · MIT · trending
-  - Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.
-  - hits: script
-- **[kurokichi-dev/dialoq-studio-gemini](https://github.com/kurokichi-dev/dialoq-studio-gemini)** · 10 pts · ★29 · 4.8★/day · MIT · new
-  - Dialoq Studio — Multi-speaker Text-to-Speech studio in the browser, powered by Gemini 3.8 Flash TTS. Bring your own API key, no account needed.
-  - hits: speech, voice, script
-- **[Fixed-Seed/Robin](https://github.com/Fixed-Seed/Robin)** · 6 pts · ★25 · 0.9★/day · NOASSERTION · new ⚠ no-license
-  - Robin, an open-weights speech model: design a voice from text, re-voice your own takes, train a voice LoRA. 48 kHz, English and Japanese, with ComfyUI nodes.
-  - hits: speech, voice
-- **[n24q02m/workspace](https://github.com/n24q02m/workspace)** · 1 pts · ★2 · 0.0★/day · Apache-2.0 · awesome:punkpeye/awesome-mcp-servers
-  - Google Workspace MCP server (Docs/Drive/Calendar/Gmail/Sheets/Slides/Tasks/Chat/People + multi-account) — vendored gemini-cli workspace-server + hull auth
-  - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-14_
+_Window: since 2026-11-15_
 
 _No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-14_
+_Window: since 2026-11-15_
 
-_No new candidates._
+- **[BennettBlackCode/heatmapseo](https://github.com/BennettBlackCode/heatmapseo)** · 8 pts · ★22 · 4.4★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0
+  - Open-source local SEO for agencies: Google Maps geo-grid rank tracking, white-label reports and more. Bring your own keys.
+  - hits: seo, geo
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-11_
+_Window: since 2026-12-12_
 
-- **[KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo)** · 43 pts · ★5618 · 22.8★/day · NOASSERTION · trending ⚠ no-license
-  - The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.
-  - hits: mcp, agent, claude, api, scraping
-- **[simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research)** · 38 pts · ★4286 · 26.5★/day · MIT · trending
-  - Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A research workbench for China A-shares, US and HK stocks.
-  - hits: mcp, agent, claude, llm, api
-- **[FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)** · 38 pts · ★4459 · 74.3★/day · MIT · active
-  - Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
-  - hits: browser, video
-- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · 36 pts · ★40225 · 133.2★/day · MIT · trending
-  - Hundreds of models & providers. One command to find what runs on your hardware.
-  - hits: llm
-- **[AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness)** · 35 pts · ★4339 · 52.3★/day · Apache-2.0 · trending
-  - Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · 67 pts · ★453 · 453.0★/day · MIT · new
+  - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+  - hits: mcp, agent, claude, llm, alternative to, open-source alternative, voice
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** · 53 pts · ★194 · 194.0★/day · MIT · new
+  - An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.
+  - hits: agent, automation, alternative to, open-source alternative, voice
+- **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** · 51 pts · ★9221 · 146.4★/day · MIT · trending
+  - Experience-Driven Black-Box Cost Control for Coding Agents
+  - hits: agent, agentic, claude, llm
+- **[aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud)** · 46 pts · ★806 · 2.8★/day · MIT · active
+  - AI agents that ship PRs, find bugs and write your reports, 24/7.
+  - hits: mcp, agent, claude, llm, automation, self-hosted
+- **[callstack/agent-device](https://github.com/callstack/agent-device)** · 46 pts · ★5734 · 18.0★/day · MIT · trending
+  - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.
+  - hits: mcp, agent, agentic, automation, api
+- **[lobehub/lobehub](https://github.com/lobehub/lobehub)** · 44 pts · ★86688 · 66.5★/day · NOASSERTION · trending ⚠ no-license
+  - 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+  - hits: mcp, agent
+- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** · 42 pts · ★7910 · 48.5★/day · MIT · trending
+  - 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+  - hits: mcp, agent, claude
+- **[Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** · 41 pts · ★7014 · 6.6★/day · Apache-2.0 · trending
+  - Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+  - hits: mcp, agent, agentic, llm
+- **[soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity)** · 38 pts · ★234 · 234.0★/day · Apache-2.0 · new
+  - Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed archive of the pre-2022 human web.
   - hits: agent
-- **[sahenjp/RustXNG](https://github.com/sahenjp/RustXNG)** · 31 pts · ★161 · 161.0★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0
-  - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.
-  - hits: agent, self-hosted
-- **[priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook)** · 30 pts · ★143 · 47.7★/day · no license · new ⚠ no-license
-  - How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.
-  - hits: agent, claude, llm
-- **[rapidaai/voice-ai](https://github.com/rapidaai/voice-ai)** · 30 pts · ★769 · 0.7★/day · NOASSERTION · active ⚠ no-license
-  - Rapida is an open-source, end-to-end voice AI orchestration platform for building real-time conversational voice agents with audio streaming, STT, TTS, VAD, multi-channel integration, agent state management, and observability.
-  - hits: agent, api, voice
-- **[duozokker/zack](https://github.com/duozokker/zack)** · 29 pts · ★70 · 23.3★/day · MIT · new
-  - Tasks, wiki and time tracking for a small team and its AI agents, in one place every agent can read.
-  - hits: mcp, agent, self-hosted
-- **[bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)** · 27 pts · ★7892 · 36.0★/day · AGPL-3.0 · trending ⚠ copyleft:agpl-3.0
-  - BookOrbit: Your Reading Space
-  - hits: self-hosted, docker
-- **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** · 25 pts · ★19794 · 39.3★/day · Apache-2.0 · trending
-  - Wan: Open and Advanced Large-Scale Video Generative Models
-  - hits: video
-- **[mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie)** · 25 pts · ★901 · 4.2★/day · MIT · active
-  - Your agent runs on a Mac that isn't your daily driver. agentcookie keeps its sessions in sync with the Mac you actually browse on, continuously, encrypted over Tailscale, so OpenClaw, Hermes, or any other agent runtime wakes up authenticated. macOS, peer-to-peer, no cloud middleman.
-  - hits: agent, automation
-- **[Phantom-Con-Artist/unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design)** · 24 pts · ★60 · 30.0★/day · MIT · new
-  - Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins that carry something, evidence-checked output.
+- **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** · 33 pts · ★28791 · 121.5★/day · MIT · trending ⚠ pipe-to-shell installer
+  - Design physical products with AI
+  - hits: agent
+- **[current/matter](https://github.com/current/matter)** · 33 pts · ★211 · 211.0★/day · MIT · new
+  - The best way to control Claude Code, Codex and more from any computer or phone
+  - hits: claude
+- **[ANDRETRIPOL/OpenGhost](https://github.com/ANDRETRIPOL/OpenGhost)** · 32 pts · ★512 · 6.3★/day · MIT · trending
+  - Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.
+  - hits: agent, claude, llm, browser
+- **[zeeekh35k/ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent)** · 31 pts · ★101 · 50.5★/day · MIT · new
+  - AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.
+  - hits: mcp, agent, claude
+- **[oil-oil/xhs-check](https://github.com/oil-oil/xhs-check)** · 30 pts · ★90 · 90.0★/day · MIT · new
+  - 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill
   - hits: agent, claude, video
-- **[zk19177/cursor-ai-windows](https://github.com/zk19177/cursor-ai-windows)** · 23 pts · ★103 · 103.0★/day · no license · new ⚠ no-license
-  - Cursor AI code editor for Windows x64. Agent-first coding, codebase context, inline edits and integrated AI workflows.
-  - hits: agent, workflow
-- **[Carm1ne6/jailbreak-every-ai](https://github.com/Carm1ne6/jailbreak-every-ai)** · 22 pts · ★109 · 36.3★/day · MIT · new ⚠ pipe-to-shell installer
-  - One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.
-  - hits: agent, claude, llm
+- **[crispens/fanqiecli](https://github.com/crispens/fanqiecli)** · 29 pts · ★271 · 135.5★/day · NOASSERTION · new ⚠ no-license, pipe-to-shell installer
+  - 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
+  - hits: agent, claude
