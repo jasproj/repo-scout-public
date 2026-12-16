@@ -1,84 +1,86 @@
 # Repo Scout — 2026-12-16
 
-Window: since 2026-12-13 (niche profiles wider, see each section) · queries 164 · raw 552 · trending 57 · awesome-list adds 2 · new scored 105 · clones dropped 0 · lure READMEs dropped 14
+Window: since 2026-12-13 (niche profiles wider, see each section) · queries 164 · raw 577 · trending 53 · awesome-list adds 1 · new scored 118 · clones dropped 0 · lure READMEs dropped 16
 
 ## PrompterQ (teleprompter software)
 
 _Window: since 2026-11-16_
 
-- **[AustinAWay/Darian-Voice](https://github.com/AustinAWay/Darian-Voice)** · 23 pts · ★67 · 67.0★/day · MIT · new
-  - Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices. Just 93K parameters, 410× real-time speech generation on a single AMD EPYC CPU thread, and 2 MB of memory. No GPU required.
-  - hits: speech, voice
-- **[ethanplusai/resonance](https://github.com/ethanplusai/resonance)** · 18 pts · ★39 · 39.0★/day · MIT · new
-  - Design a voice by talking to it. Local voice design, cloning and speech synthesis on Apple Silicon with Qwen3-TTS and MLX.
-  - hits: speech, voice
-- **[ocsjs/ocsjs](https://github.com/ocsjs/ocsjs)** · 11 pts · ★6084 · 2.5★/day · MIT · trending
-  - OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课  ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。
+- **[SecFathy/Cuecast](https://github.com/SecFathy/Cuecast)** · 23 pts · ★20 · 10.0★/day · MIT · new ⚠ pattern:tutorial
+  - 🎬 Native macOS screen recorder for teachers and creators. Hidden teleprompter, camera bubble, separate mic and system audio, crash recovery, and course mode with optional Google Drive upload. Built with Rust, Tauri 2 and ScreenCaptureKit.
+  - hits: teleprompter, prompter
+- **[ant-design/ant-design](https://github.com/ant-design/ant-design)** · 15 pts · ★100615 · 23.7★/day · MIT · trending
+  - An enterprise-class UI design language and React UI library
   - hits: script
-- **[konvajs/konva](https://github.com/konvajs/konva)** · 8 pts · ★15263 · 3.5★/day · NOASSERTION · trending ⚠ no-license
-  - Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
+- **[ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework)** · 13 pts · ★52816 · 10.9★/day · MIT · trending
+  - A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.
+  - hits: script
+- **[jonobr1/two.js](https://github.com/jonobr1/two.js)** · 11 pts · ★9001 · 1.7★/day · MIT · trending
+  - A renderer agnostic two-dimensional drawing api for the web
   - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
 _Window: since 2026-11-16_
 
-_No new candidates._
+- **[jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet)** · 14 pts · ★30439 · 6.4★/day · Apache-2.0 · trending
+  - Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
+  - hits: conference
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
 _Window: since 2026-11-16_
 
-- **[dgtldept/claude-marketing](https://github.com/dgtldept/claude-marketing)** · 28 pts · ★259 · 0.8★/day · MIT · active
-  - 57 open-source Claude Code skills for marketers: scored Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO and AEO/GEO audits. Agent Skills format; works with Cursor, Copilot, Gemini CLI.
-  - hits: seo, geo
+- **[Suganthan-Mohanadasan/Suganthans-GSC-MCP](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP)** · 35 pts · ★204 · 0.8★/day · Apache-2.0 · active
+  - An MCP server for Google Search Console. Ask Claude questions about your search data and get real answers. 36 tools: clicks from AI Overviews and AI Mode, quick wins, cannibalisation, content decay, CTR benchmarking, image SEO, alerting, the Indexing API, and your YouTube, Instagram, TikTok and X ac
+  - hits: seo, search console, gsc, indexing
 
 ## New-project opportunities (diversification)
 
 _Window: since 2026-12-13_
 
-- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** · 58 pts · ★375 · 375.0★/day · Apache-2.0 · new
-  - Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).
-  - hits: agent, automation, alternative to, open-source alternative, voice
-- **[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)** · 56 pts · ★218 · 218.0★/day · Apache-2.0 · new
-  - The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all
-  - hits: mcp, agent, llm, automation, alternative to, voice
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · 52 pts · ★105 · 105.0★/day · Apache-2.0 · new ⚠ pipe-to-shell installer
-  - Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-  - hits: mcp, agent, automation, alternative to, voice
-- **[openwaka/openwaka](https://github.com/openwaka/openwaka)** · 49 pts · ★133 · 66.5★/day · NOASSERTION · new ⚠ no-license
-  - Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
-  - hits: mcp, agent, self-hosted, alternative to, whatsapp
-- **[KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** · 48 pts · ★96605 · 350.0★/day · MIT · active ⚠ pipe-to-shell installer
-  - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
-  - hits: agent, claude, llm
-- **[oraios/serena](https://github.com/oraios/serena)** · 44 pts · ★32282 · 51.0★/day · NOASSERTION · trending ⚠ no-license
-  - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
-  - hits: mcp, agent, claude
-- **[Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)** · 43 pts · ★76 · 76.0★/day · Apache-2.0 · new
-  - Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.
-  - hits: agent, alternative to, voice
-- **[mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills)** · 42 pts · ★5533 · 18.0★/day · NOASSERTION · active ⚠ no-license
-  - Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.
-  - hits: mcp, agent, claude, automation, workflow
-- **[zicojiao/opendive](https://github.com/zicojiao/opendive)** · 34 pts · ★76 · 76.0★/day · MIT · new
-  - Building an open-source alternative to OpenAI Skydive for macOS.
-  - hits: alternative to, open-source alternative, voice
-- **[Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive)** · 34 pts · ★81 · 40.5★/day · Apache-2.0 · new
-  - Agentic voice control for your Mac, open-source analog to OpenAI Skydive
-  - hits: agent, agentic, voice
-- **[amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills)** · 34 pts · ★2808 · 15.2★/day · MIT · trending
-  - Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.
-  - hits: agent, claude
-- **[Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)** · 31 pts · ★3597 · 3.2★/day · MIT · active
-  - Open-source voice-and-screen agent. Say it, your Mac does it.
+- **[pibotspace/PiBot](https://github.com/pibotspace/PiBot)** · 48 pts · ★994 · 39.8★/day · Apache-2.0 · active
+  - Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.
+  - hits: mcp, agent, claude, automation, self-hosted, browser
+- **[nafisfaysal/OpenSkydive](https://github.com/nafisfaysal/OpenSkydive)** · 46 pts · ★74 · 74.0★/day · MIT · new
+  - An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, or Gemini
+  - hits: claude, alternative to, open-source alternative, voice
+- **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** · 44 pts · ★188 · 188.0★/day · MIT · new
+  - Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
+  - hits: mcp, agent, llm, api
+- **[ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow)** · 43 pts · ★225 · 112.5★/day · NOASSERTION · new ⚠ no-license
+  - AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
+  - hits: mcp, api, video, chrome extension
+- **[kendrekaran/freefall](https://github.com/kendrekaran/freefall)** · 35 pts · ★68 · 68.0★/day · MIT · new
+  - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
+  - hits: agent, claude, llm, voice
+- **[Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows)** · 34 pts · ★57554 · 99.1★/day · MIT · trending ⚠ stale
+  - all of the workflows of n8n i could find (also from the site itself)
+  - hits: workflow
+- **[Zaneris/passenger](https://github.com/Zaneris/passenger)** · 33 pts · ★1817 · 27.5★/day · MIT · trending
+  - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+  - hits: mcp, agent
+- **[DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)** · 30 pts · ★88 · 88.0★/day · Apache-2.0 · new
+  - Voice-driven agent that operates an iPhone in real time, running on the phone.
   - hits: agent, voice
-- **[datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm)** · 26 pts · ★35330 · 37.9★/day · NOASSERTION · active ⚠ no-license
-  - 📚 从零开始构建大模型
-  - hits: agent, llm
-- **[gongnyang/awesome-ai-infographics](https://github.com/gongnyang/awesome-ai-infographics)** · 25 pts · ★81 · 81.0★/day · MIT · new
-  - AI 에이전트가 덱·대시보드를 만들 때 가져다 쓰는 시각화 조각 모음 · Visualization pieces for AI agents building decks and dashboards
+- **[n4wmachine/creator-distill](https://github.com/n4wmachine/creator-distill)** · 29 pts · ★106 · 106.0★/day · MIT · new
+  - Distill any practitioner YouTube channel into a reusable, updatable Creator Brain for Claude Code, Codex, and Antigravity.
+  - hits: claude
+- **[xiaomizhaMt/agent-pigeon](https://github.com/xiaomizhaMt/agent-pigeon)** · 28 pts · ★51 · 25.5★/day · MIT · new
+  - A local MCP hub for Codex, Claude Code, and Antigravity on Windows. Exchange tasks across projects, collect replies, and look up earlier discussions. ｜ 通过本机 MCP 让同一台 Windows 电脑上的编程助手跨项目互发任务、取回回复，按需回看原对话。
+  - hits: mcp, agent, claude
+- **[sqfcyily/deva](https://github.com/sqfcyily/deva)** · 27 pts · ★2352 · 27.3★/day · MIT · trending
+  - 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。
   - hits: agent
-- **[bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai)** · 25 pts · ★8650 · 13.0★/day · MIT · active
-  - FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
-  - hits: automation, workflow
+- **[Intelfy-Co/rbx-headless](https://github.com/Intelfy-Co/rbx-headless)** · 26 pts · ★100 · 50.0★/day · MIT · new
+  - Run Roblox Luau tests without opening Studio. Parallel workers, simulated clients, DataStore fault injection and a local MCP server, built in Rust.
+  - hits: mcp
+- **[witnesstodark/broken-sky](https://github.com/witnesstodark/broken-sky)** · 25 pts · ★60 · 60.0★/day · MIT · new
+  - World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.
+  - hits: agent, claude
+- **[deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll)** · 25 pts · ★99 · 99.0★/day · no license · new ⚠ no-license
+  - A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.
+  - hits: claude, voice
+- **[yaojingang/yao-geo-skills](https://github.com/yaojingang/yao-geo-skills)** · 25 pts · ★945 · 3.8★/day · MIT · active
+  - An open-source Skill collection for GEO content and workflows, continuously updated.
+  - hits: agent, automation, workflow
