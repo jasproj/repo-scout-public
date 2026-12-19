@@ -1,81 +1,76 @@
-# Repo Scout — 2026-12-18
+# Repo Scout — 2026-12-19
 
-Window: since 2026-12-15 (niche profiles wider, see each section) · queries 164 · raw 588 · trending 51 · awesome-list adds 2 · new scored 109 · clones dropped 0 · lure READMEs dropped 14
+Window: since 2026-12-16 (niche profiles wider, see each section) · queries 164 · raw 563 · trending 54 · awesome-list adds 1 · new scored 95 · clones dropped 0 · lure READMEs dropped 14
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-18_
+_Window: since 2026-11-19_
 
-- **[digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit)** · 23 pts · ★3070 · 8.2★/day · MIT · trending ⚠ pipe-to-shell installer
-  - Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents
-  - hits: speech, voice, script
-- **[YishenTu/claudian](https://github.com/YishenTu/claudian)** · 21 pts · ★16322 · 43.2★/day · MIT · trending
-  - An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
-  - hits: obs
-- **[priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide)** · 20 pts · ★38 · 19.0★/day · Apache-2.0 · new ⚠ pipe-to-shell installer
-  - Open-source OpenAI Skydive alternative for Linux and Windows: talk, and your computer does it. Voice computer-use agent in Rust, local Whisper speech-to-text.
-  - hits: speech, voice, whisper
+- **[cynicalight/NeoRead](https://github.com/cynicalight/NeoRead)** · 10 pts · ★1020 · 13.2★/day · no license · trending ⚠ no-license
+  - Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.
+  - hits: script
+- **[westpoint-io/mimik](https://github.com/westpoint-io/mimik)** · 8 pts · ★2672 · 9.8★/day · MIT · trending ⚠ pattern:tutorial
+  - 🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖
+  - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-18_
+_Window: since 2026-11-19_
 
 _No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-18_
+_Window: since 2026-11-19_
 
-- **[qianshuixia/ship-audit-skill](https://github.com/qianshuixia/ship-audit-skill)** · 12 pts · ★15 · 5.0★/day · MIT · new
-  - Pre-launch 48-check production audit skill for Cloudflare + Stripe indie SaaS & Web apps (zero-dep CLI + Agent playbook)
-  - hits: seo
+_No new candidates._
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-15_
+_Window: since 2026-12-16_
 
-- **[elreco/opendive](https://github.com/elreco/opendive)** · 48 pts · ★67 · 33.5★/day · MIT · new
-  - Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.
-  - hits: mcp, agent, automation, alternative to, open-source alternative, voice
-- **[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)** · 42 pts · ★28341 · 43.7★/day · MIT · trending
-  - Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
-  - hits: agent, agentic, claude
-- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · 41 pts · ★15214 · 28.9★/day · MIT · trending ⚠ stale
-  - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capa
-  - hits: mcp, agent, claude, llm, automation
-- **[khoj-ai/khoj](https://github.com/khoj-ai/khoj)** · 39 pts · ★38482 · 19.7★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
-  - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
-  - hits: agent, claude, llm, automation, self-hosted, whatsapp
-- **[museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · 35 pts · ★649 · 92.7★/day · MIT · active
-  - Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.
-  - hits: video
-- **[dev-district/awesome-roblox-skills](https://github.com/dev-district/awesome-roblox-skills)** · 34 pts · ★55 · 55.0★/day · no license · new ⚠ no-license
-  - A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.
-  - hits: agent, claude, directory
-- **[kendrekaran/glide](https://github.com/kendrekaran/glide)** · 32 pts · ★138 · 46.0★/day · MIT · new
-  - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
-  - hits: agent, claude, llm, voice
-- **[ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)** · 32 pts · ★92 · 92.0★/day · MIT · new
-  - Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.
-  - hits: agent, claude
-- **[ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft)** · 31 pts · ★140 · 140.0★/day · MIT · new
-  - Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.
-  - hits: agent, claude
-- **[wrong-nebula/glide](https://github.com/wrong-nebula/glide)** · 31 pts · ★72 · 72.0★/day · MIT · new
-  - Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror
-  - hits: agent, voice
-- **[BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)** · 31 pts · ★105 · 35.0★/day · MIT · new
-  - Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.
-  - hits: agent, automation, voice
-- **[ftooling/fcode](https://github.com/ftooling/fcode)** · 30 pts · ★176 · 176.0★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0, pipe-to-shell installer
-  - Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm
-  - hits: mcp, agent
-- **[kenveroworks/benson](https://github.com/kenveroworks/benson)** · 30 pts · ★125 · 62.5★/day · MIT · new
-  - The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)
-  - hits: agent, voice
-- **[Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender)** · 29 pts · ★317 · 158.5★/day · MIT · new
-  - A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.
-  - hits: claude
-- **[voyager-so/physika](https://github.com/voyager-so/physika)** · 28 pts · ★427 · 213.5★/day · NOASSERTION · new ⚠ no-license
-  - Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake
+- **[CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)** · 54 pts · ★36185 · 120.6★/day · MIT · trending
+  - Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
+  - hits: agent, automation, api, scraping, browser
+- **[pascalorg/editor](https://github.com/pascalorg/editor)** · 48 pts · ★26382 · 61.5★/day · MIT · trending
+  - Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
+  - hits: mcp, agent, browser
+- **[AIPexStudio/AIPex](https://github.com/AIPexStudio/AIPex)** · 47 pts · ★1294 · 1.5★/day · MIT · active
+  - AIPex: AI browser automation assistant, no migration and privacy first. Alternative to Manus Browser Operator、 Claude Chrome and Agent Browser
+  - hits: mcp, agent, claude, automation, alternative to, browser
+- **[kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)** · 43 pts · ★23746 · 5.1★/day · MIT · active
+  - Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fast web apps.
+  - hits: saas, boilerplate, starter, stripe, production-ready
+- **[Souravdey777/notchling](https://github.com/Souravdey777/notchling)** · 39 pts · ★89 · 29.7★/day · MIT · new
+  - Bob the Notchling: an open-source alternative to OpenAI's Skydive that lives in your Mac's notch. Watches your Claude Code sessions, uses your Mac, and types what you say.
+  - hits: agent, claude, alternative to, open-source alternative
+- **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** · 37 pts · ★99901 · 1161.6★/day · NOASSERTION · active ⚠ no-license
+  - 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+  - hits: agent, llm, self-hosted, marketplace
+- **[gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio)** · 36 pts · ★162 · 81.0★/day · NOASSERTION · new ⚠ no-license
+  - All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
+  - hits: agent, voice, video
+- **[mynaparrot/plugNmeet](https://github.com/mynaparrot/plugNmeet)** · 35 pts · ★591 · 0.3★/day · MIT · awesome:awesome-selfhosted/awesome-selfhosted
+  - Open-source, self-hosted video conferencing on LiveKit. Scalable, customizable, AI-powered — embed into any website or app.
+  - hits: agent, self-hosted, video
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** · 34 pts · ★578 · 578.0★/day · MIT · new ⚠ pipe-to-shell installer
+  - A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.
   - hits: agent
+- **[51bodila/multi-model-cheat-codes](https://github.com/51bodila/multi-model-cheat-codes)** · 33 pts · ★70 · 70.0★/day · MIT · new
+  - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
+  - hits: agent, agentic, claude, llm
+- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** · 33 pts · ★8513 · 115.0★/day · MIT · trending
+  - Local inference engine optimized for NVIDIA Blackwell
+  - hits: llm
+- **[Newzil-git/3DWorldBuilding.skill](https://github.com/Newzil-git/3DWorldBuilding.skill)** · 32 pts · ★70 · 70.0★/day · MIT · new
+  - Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents.
+  - hits: mcp, agent
+- **[khangvicky/Ui_Nexus_Agent](https://github.com/khangvicky/Ui_Nexus_Agent)** · 29 pts · ★64 · 64.0★/day · MIT · new
+  - Let Claude Code, Codex and Antigravity chats on one Windows PC message each other by chat title — delivered instantly, even mid-task. No mouse control, one-command install.
+  - hits: agent, claude
+- **[stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator)** · 26 pts · ★1440 · 1440.0★/day · no license · new ⚠ no-license
+  - Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com
+  - hits: api, video
+- **[cayden970207/pixel-barista](https://github.com/cayden970207/pixel-barista)** · 26 pts · ★145 · 72.5★/day · NOASSERTION · new ⚠ no-license
+  - ☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).
+  - hits: agent, claude
