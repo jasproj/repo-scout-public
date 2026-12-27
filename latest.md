@@ -1,78 +1,88 @@
-# Repo Scout — 2026-12-26
+# Repo Scout — 2026-12-27
 
-Window: since 2026-12-23 (niche profiles wider, see each section) · queries 164 · raw 583 · trending 57 · awesome-list adds 0 · new scored 99 · clones dropped 0 · lure READMEs dropped 10
+Window: since 2026-12-24 (niche profiles wider, see each section) · queries 164 · raw 563 · trending 62 · awesome-list adds 2 · new scored 89 · clones dropped 0 · lure READMEs dropped 9
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-11-26_
+_Window: since 2026-11-27_
 
-- **[reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)** · 15 pts · ★46976 · 19.0★/day · MIT · trending
-  - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
+- **[SSS-Sunshine/QwenDive](https://github.com/SSS-Sunshine/QwenDive)** · 29 pts · ★264 · 264.0★/day · MIT · new
+  - Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8
+  - hits: speech, voice
+- **[anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)** · 27 pts · ★11884 · 194.8★/day · MIT · trending
+  - Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
   - hits: script
-- **[frappe/lms](https://github.com/frappe/lms)** · 1 pts · ★3550 · 1.7★/day · AGPL-3.0 · trending ⚠ copyleft:agpl-3.0, pattern:tutorial
-  - Easy to Use, 100% Open Source Learning Management System
+- **[WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys)** · 14 pts · ★12127 · 6.7★/day · MIT · trending
+  - Socket-based TS/JavaScript API for WhatsApp Web
+  - hits: websocket, script
+- **[playcanvas/engine](https://github.com/playcanvas/engine)** · 13 pts · ★17625 · 3.8★/day · MIT · trending
+  - Open-source web graphics engine built on WebGPU and WebGL2
+  - hits: script
+- **[typeorm/typeorm](https://github.com/typeorm/typeorm)** · 12 pts · ★36736 · 9.3★/day · MIT · trending
+  - TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
+  - hits: script
+- **[znuny/Znuny](https://github.com/znuny/Znuny)** · 7 pts · ★627 · 0.3★/day · GPL-3.0 · awesome:awesome-selfhosted/awesome-selfhosted ⚠ copyleft:gpl-3.0
+  - Znuny is a free, open-source, and versatile web-based ticketing system for Customer Service, Help Desk, IT Service Management, and more. It is built for transparency and long-term sustainability and is highly tailorable to your organization's needs.
   - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-11-26_
+_Window: since 2026-11-27_
 
-- **[invoicerr-app/invoicerr](https://github.com/invoicerr-app/invoicerr)** · 16 pts · ★738 · 1.3★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
-  - Open-source, self-hosted invoicing for freelancers and small businesses: quotes with e-signature, invoices, payments, REST API and e-invoicing formats. Runs with Docker.
-  - hits: quote, invoice
+_No new candidates._
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-11-26_
+_Window: since 2026-11-27_
 
 _No new candidates._
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-23_
+_Window: since 2026-12-24_
 
-- **[farrashaykar/AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP)** · 48 pts · ★101 · 101.0★/day · MIT · new
-  - A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.
-  - hits: mcp, agent, llm, automation, self-hosted, browser
-- **[zernio-dev/madison](https://github.com/zernio-dev/madison)** · 46 pts · ★189 · 63.0★/day · Apache-2.0 · new
-  - Madison is an open source AI agent for your Google and Meta ads
-  - hits: mcp, agent, claude, automation, self-hosted
-- **[LodyAI/Lody](https://github.com/LodyAI/Lody)** · 44 pts · ★2207 · 15.7★/day · Apache-2.0 · trending ⚠ pipe-to-shell installer
-  - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
-  - hits: mcp, agent, agentic, claude, workflow
-- **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** · 42 pts · ★752 · 12.1★/day · MIT · trending
-  - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-  - hits: mcp, agent, claude, automation, browser
-- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** · 41 pts · ★86013 · 83.4★/day · NOASSERTION · trending ⚠ no-license
-  - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-  - hits: agent, agentic, llm, workflow
-- **[moysesinsan23/clickup-full-bajaren](https://github.com/moysesinsan23/clickup-full-bajaren)** · 36 pts · ★132 · 132.0★/day · no license · new ⚠ no-license
-  - Connect AI assistants to ClickUp and call API operations through a local MCP server.
-  - hits: mcp, agent, claude, llm, api
-- **[eudk/awesome-ai-tools](https://github.com/eudk/awesome-ai-tools)** · 36 pts · ★630 · 0.6★/day · CC0-1.0 · active
-  - A curated list of 800+ AI tools, models and learning resources in 19 categories: assistants, coding agents, image, video and audio generation, local AI and more.
-  - hits: agent, claude, llm, video
-- **[mingzi206-gh/AetherHub](https://github.com/mingzi206-gh/AetherHub)** · 34 pts · ★149 · 49.7★/day · NOASSERTION · new ⚠ no-license
-  - Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.
-  - hits: mcp, llm, self-hosted
-- **[Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll)** · 33 pts · ★244 · 244.0★/day · MIT · new
-  - Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.
-  - hits: agent, claude
-- **[afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker)** · 33 pts · ★152 · 50.7★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0
-  - If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.
-  - hits: agent, claude, alternative to
-- **[AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory)** · 32 pts · ★223 · 111.5★/day · MIT · new
-  - The open standard for AI factories: six building blocks for work that agents do and people decide on. Starts with software: sets up your software factory, tests it and shows how it runs.
-  - hits: agent, claude
-- **[isthisben/clot](https://github.com/isthisben/clot)** · 32 pts · ★72 · 72.0★/day · MIT · new
-  - 350 KB native macOS screen recorder + MCP server in Blood & Objective-C
-  - hits: mcp, claude
-- **[divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson)** · 31 pts · ★239 · 79.7★/day · NOASSERTION · new ⚠ no-license
-  - Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, Host, and AI-agent telemetry
-  - hits: agent, self-hosted
-- **[GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT)** · 30 pts · ★17130 · 12.3★/day · MIT · active
-  - Automated Penetration Testing Agentic Framework Powered by Large Language Models
+- **[starixs/StarDive](https://github.com/starixs/StarDive)** · 48 pts · ★1023 · 93.0★/day · NOASSERTION · active ⚠ no-license
+  - Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。
+  - hits: mcp, agent, llm, automation, voice
+- **[pardnchiu/Agenvoy](https://github.com/pardnchiu/Agenvoy)** · 48 pts · ★768 · 2.4★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via an MCP server.
+  - hits: mcp, agent, agentic, claude, llm, automation, workflow, self-hosted
+- **[HeyPuter/everything](https://github.com/HeyPuter/everything)** · 42 pts · ★13740 · 183.2★/day · MIT · trending
+  - We're rebuilding and open-sourcing the world’s software from scratch.
+  - hits: saas
+- **[skydivelight/SkydiveLight](https://github.com/skydivelight/SkydiveLight)** · 38 pts · ★106 · 106.0★/day · Apache-2.0 · new
+  - A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.
+  - hits: agent, llm, automation, voice, video
+- **[microsoft/agent-lightning](https://github.com/microsoft/agent-lightning)** · 35 pts · ★19346 · 34.7★/day · MIT · trending
+  - The absolute trainer to light up AI agents.
   - hits: agent, agentic, llm
-- **[proxysoul/Empryo](https://github.com/proxysoul/Empryo)** · 28 pts · ★1709 · 5.7★/day · NOASSERTION · active ⚠ no-license, pipe-to-shell installer
-  - AI coding agent for desktop, terminal and phone. Maps your projects, edits code by name and checks its own work. Mito leads many agents for you. Any model, or the plan you already pay for.
-  - hits: agent, claude, llm, lead
+- **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** · 35 pts · ★1506 · 17.3★/day · MIT · trending
+  - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+  - hits: agent, automation
+- **[andreaskruszakin/Bonker](https://github.com/andreaskruszakin/Bonker)** · 34 pts · ★99 · 49.5★/day · Apache-2.0 · new
+  - Fastest browser tests for AI agents. Runs your Playwright files unchanged in Chromium, WebKit and Firefox, and films animations frame by frame.
+  - hits: mcp, agent, automation, browser
+- **[8toy/antigravity-skills](https://github.com/8toy/antigravity-skills)** · 34 pts · ★92 · 46.0★/day · MIT · new
+  - Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.
+  - hits: agent, claude, automation, video
+- **[G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin)** · 32 pts · ★83 · 27.7★/day · GPL-3.0 · new ⚠ copyleft:gpl-3.0, pipe-to-shell installer
+  - A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.
+  - hits: mcp, agent, agentic, automation, browser
+- **[paipiange2/ai-minigame-publisher](https://github.com/paipiange2/ai-minigame-publisher)** · 31 pts · ★109 · 109.0★/day · MIT · new ⚠ pipe-to-shell installer
+  - One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)
+  - hits: agent, claude
+- **[blackholll/loonflow](https://github.com/blackholll/loonflow)** · 31 pts · ★2095 · 0.6★/day · AGPL-3.0 · active ⚠ copyleft:agpl-3.0
+  - A Intelligent and Visual Process Automation System,  ticket, workflow, MCP
+  - hits: mcp, automation, workflow
+- **[MatinSenPai/senpai-academy](https://github.com/MatinSenPai/senpai-academy)** · 25 pts · ★191 · 63.7★/day · Apache-2.0 · new ⚠ pattern:tutorial
+  - Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatible, with practice, hints and spaced review.
+  - hits: agent, claude
+- **[Serion89/gamedev](https://github.com/Serion89/gamedev)** · 23 pts · ★182 · 91.0★/day · MIT · new
+  - Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.
+  - hits: claude
+- **[bravohenry/tahoeui](https://github.com/bravohenry/tahoeui)** · 22 pts · ★87 · 87.0★/day · MIT · new
+  - One React interface for people and agents. 26 editable components built with UI SDK and AI SDK.
+  - hits: agent
+- **[Hash-7777/Opus-5.6_blender_motion_graphics_skill](https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill)** · 22 pts · ★79 · 39.5★/day · MIT · new
+  - Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology.
+  - hits: agent, voice, video
