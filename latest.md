@@ -1,88 +1,95 @@
-# Repo Scout — 2027-01-01
+# Repo Scout — 2027-01-02
 
-Window: since 2026-12-29 (niche profiles wider, see each section) · queries 164 · raw 584 · trending 62 · awesome-list adds 0 · new scored 88 · clones dropped 0 · lure READMEs dropped 8
+Window: since 2026-12-30 (niche profiles wider, see each section) · queries 164 · raw 570 · trending 67 · awesome-list adds 1 · new scored 83 · clones dropped 0 · lure READMEs dropped 9
 
 ## PrompterQ (teleprompter software)
 
-_Window: since 2026-12-02_
+_Window: since 2026-12-03_
 
-- **[babysor/UniThroat](https://github.com/babysor/UniThroat)** · 24 pts · ★36849 · 18.7★/day · MIT · active
-  - Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.
+- **[midudev/midu-prompt](https://github.com/midudev/midu-prompt)** · 39 pts · ★79 · 79.0★/day · GPL-3.0 · new ⚠ copyleft:gpl-3.0
+  - El teleprompter para macOS que sigue tu voz. Nativo, ligero y todo en tu Mac.
+  - hits: teleprompter, prompter, speech
+- **[vovanphuc/HarmoChrono](https://github.com/vovanphuc/HarmoChrono)** · 25 pts · ★828 · 31.8★/day · Apache-2.0 · new
+  - Real-time voice isolation and noise suppression on CPU or WebGPU. Reduce background noise or separate vocals from music with the Python SDK or HarmoChrono Studio Chrome extension. Includes a vocal remover, a LiveKit plugin for speech enhancement and optional Apache-2.0 v2 weights.
   - hits: speech, voice
-- **[okej44130-a11y/Desktop-AI-Pet-PC](https://github.com/okej44130-a11y/Desktop-AI-Pet-PC)** · 24 pts · ★106 · 53.0★/day · MIT · new
-  - AI Desktop Pet is an interactive Windows companion featuring animated Live2D characters, voice conversations, persistent memory, and AI-powered roleplay. It supports multiple AI providers, offline text-to-speech voices, and shared anime watching sessions, bringing a personalized virtual companion di
-  - hits: speech, voice
-- **[awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter)** · 15 pts · ★6466 · 21.6★/day · MIT · trending
-  - AI-powered bug bounty hunting toolkit that works with or without subscription.
+- **[coleam00/Archon](https://github.com/coleam00/Archon)** · 18 pts · ★24267 · 35.0★/day · MIT · trending ⚠ pipe-to-shell installer
+  - The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
   - hits: script
-- **[Evilenor/Dictagram](https://github.com/Evilenor/Dictagram)** · 15 pts · ★118 · 19.7★/day · GPL-3.0 · new ⚠ copyleft:gpl-3.0
-  - Private, offline voice typing for Windows (speech to text) on Telegram's open-source TinyASR. 73 languages, subtitles, pure Rust.
-  - hits: speech, voice, script
-- **[gorhill/uBlock](https://github.com/gorhill/uBlock)** · 10 pts · ★70725 · 16.5★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
-  - uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
+- **[lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop)** · 15 pts · ★57127 · 21.2★/day · Apache-2.0 · trending
+  - 一个基于 Electron 的音乐软件
   - hits: script
-- **[dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree)** · 6 pts · ★2003 · 2.0★/day · MIT · trending ⚠ stale
-  - Procedural tree generator written with JavaScript and Three.js
+- **[tg-bomze/vocula-tts](https://github.com/tg-bomze/vocula-tts)** · 15 pts · ★107 · 35.7★/day · MIT · new
+  - Tiny text-to-speech that can be trained for any language
+  - hits: speech
+- **[KaTeX/KaTeX](https://github.com/KaTeX/KaTeX)** · 11 pts · ★20665 · 4.2★/day · MIT · trending
+  - Fast math typesetting for the web.
+  - hits: script
+- **[maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js)** · 9 pts · ★12571 · 5.7★/day · NOASSERTION · trending ⚠ no-license
+  - MapLibre GL JS - Interactive vector tile maps in the browser
   - hits: script
 
 ## National Teleprompter (business: marketing, website, clients)
 
-_Window: since 2026-12-02_
+_Window: since 2026-12-03_
 
-_No new candidates._
+- **[monicahq/monica](https://github.com/monicahq/monica)** · 13 pts · ★26843 · 7.4★/day · AGPL-3.0 · trending ⚠ copyleft:agpl-3.0
+  - Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
+  - hits: crm
 
 ## Wander Network / KWST / WTPA tour-affiliate sites
 
-_Window: since 2026-12-02_
+_Window: since 2026-12-03_
 
-_No new candidates._
+- **[CricketPrize/technical-seo-growth-skills](https://github.com/CricketPrize/technical-seo-growth-skills)** · 28 pts · ★25 · 12.5★/day · MIT · new
+  - Programmatic Technical SEO, Structured Data, Landing Pages & Growth — production Agent Skills (technical-seo, seo-kit, landing-page, marketing) with zero-dependency Node.js workspace baseline diagnostics.
+  - hits: seo, programmatic, structured data
 
 ## New-project opportunities (diversification)
 
-_Window: since 2026-12-29_
+_Window: since 2026-12-30_
 
-- **[t8y2/motty](https://github.com/t8y2/motty)** · 48 pts · ★6794 · 95.7★/day · Apache-2.0 · trending
-  - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
-  - hits: mcp, self-hosted, browser, docker
-- **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** · 45 pts · ★48668 · 30.3★/day · MIT · trending ⚠ pipe-to-shell installer
-  - Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
-  - hits: mcp, agent, claude, llm
-- **[ogentoai/bloodseo](https://github.com/ogentoai/bloodseo)** · 43 pts · ★65 · 65.0★/day · MIT · new
-  - The open source alternative to Semrush and Ahrefs: one program, a 3 MB download, for you and your AI agent. OpenSEO, rebuilt in Blood.
-  - hits: mcp, agent, self-hosted, alternative to
-- **[melonlee/NeoHub](https://github.com/melonlee/NeoHub)** · 41 pts · ★157 · 78.5★/day · Apache-2.0 · new
-  - A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and agent-powered app building.
-  - hits: agent, llm, self-hosted
-- **[lokospace-ai/LokoSpace-AI-Desktop](https://github.com/lokospace-ai/LokoSpace-AI-Desktop)** · 40 pts · ★79 · 39.5★/day · MIT · new
-  - Multi-agent AI desktop & MIT Plugin SDK (v4.2.0). Bring Claude Code, Codex & DeepSeek Harness into one group chat with SOP human approvals, MCP & .lokoharness plugins.
-  - hits: mcp, agent, claude, automation, workflow
-- **[sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge)** · 38 pts · ★913 · 2.9★/day · MIT · active
-  - oh-my-zsh for Claude Code — 16 agents, 35 commands, 32 skills, 21 safety hooks in one install. v4.0 adds an adversarial review loop: a second agent that never sees the first one's reasoning. MIT.
-  - hits: agent, claude, llm, automation, workflow
-- **[unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree)** · 36 pts · ★162 · 81.0★/day · NOASSERTION · new ⚠ no-license
-  - AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
-  - hits: agent, llm
-- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** · 34 pts · ★5636 · 29.5★/day · Apache-2.0 · trending
-  - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templa
-  - hits: agent, agentic, claude
-- **[mikedesu/berserker](https://github.com/mikedesu/berserker)** · 31 pts · ★68 · 68.0★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0
-  - Rust, provider-agnostic autonomous security testing & bug-bounty agent harness for local and cloud LLMs, built for long unattended runs.
-  - hits: agent, llm
-- **[usesyna/syna](https://github.com/usesyna/syna)** · 30 pts · ★76 · 25.3★/day · AGPL-3.0 · new ⚠ copyleft:agpl-3.0
-  - Open source team workspace you host yourself. Pages, databases, whiteboards and chat in one app, with AI answers that cite their sources and an MCP server that respects each person's permissions.
-  - hits: mcp, agent, self-hosted, api
-- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** · 29 pts · ★73519 · 77.7★/day · BSD-2-Clause · trending
-  - Truly independent web browser
-  - hits: browser
-- **[hyp3rclaw/crayon-humans](https://github.com/hyp3rclaw/crayon-humans)** · 28 pts · ★132 · 132.0★/day · Apache-2.0 · new
-  - Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.
-  - hits: agent, browser
-- **[DanisFabric/pixel-city-atlas](https://github.com/DanisFabric/pixel-city-atlas)** · 28 pts · ★60 · 60.0★/day · MIT · new
-  - Turn real places into interactive isometric pixel cities. Follow a commuter, ride a ferry and watch the city light up at dusk. An MIT-licensed agent skill for Claude Code, Codex, Cursor, Gemini CLI and OpenCode.
-  - hits: agent, claude
-- **[destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review)** · 26 pts · ★978 · 978.0★/day · no license · new ⚠ no-license
-  - Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/
+- **[AI2ROOT/ai2root-mcp](https://github.com/AI2ROOT/ai2root-mcp)** · 41 pts · ★64 · 64.0★/day · MIT · new
+  - CVE MCP server for AI-stack components: CISA KEV, EPSS, patch state and component mapping. Read-only, no API key, works in Claude, Cursor and VS Code.
+  - hits: mcp, agent, claude, llm, api
+- **[aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills)** · 37 pts · ★1432 · 14.6★/day · MIT · trending
+  - 3,485 agent awesome skills for Muse & other AI agents — 960 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com
+  - hits: agent, claude, automation
+- **[cirsiron/HomeSlate](https://github.com/cirsiron/HomeSlate)** · 36 pts · ★68 · 34.0★/day · MIT · new
+  - 住在客厅里的开源 Family Agent —— 让全家人零门槛同频日程、提醒与生活瞬间（闲置平板看板 / 小爱语音 / 飞书截图 / 农历 / 本地 Docker 自托管） / Open-source Family Agent living in the living Room - Enabling the whole family to synchronize schedules, reminders and life moments without any threshold (Idle tablet boards/Xiaoai Voice/Feishu screenshots/Luna
+  - hits: agent, self-hosted, api, voice, docker
+- **[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** · 34 pts · ★29512 · 454.0★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
+  - misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
   - hits: video
-- **[Kaos599/Maglev](https://github.com/Kaos599/Maglev)** · 26 pts · ★2263 · 37.1★/day · GPL-3.0 · trending ⚠ copyleft:gpl-3.0
-  - Download anything on Android: fastest and free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no acc
-  - hits: alternative to, browser, video
+- **[DeadInternetStudios/unfuck](https://github.com/DeadInternetStudios/unfuck)** · 33 pts · ★240 · 120.0★/day · MIT · new
+  - How fucked am I? Get a tech debt score and a roast, then unfuck it. A vibe code cleanup specialist: the AI slop cleaner skill for Claude Code, Codex and Cursor. Clean up vibe coding, remove dead code, refactor my codebase. Vibe code rescue and refactoring for technical debt. If a change breaks the a
+  - hits: agent, claude
+- **[gptme/gptme](https://github.com/gptme/gptme)** · 31 pts · ★4606 · 3.3★/day · MIT · active
+  - Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
+  - hits: agent, llm
+- **[chayanforyou/OpenScanner](https://github.com/chayanforyou/OpenScanner)** · 30 pts · ★2098 · 1049.0★/day · GPL-3.0 · new ⚠ copyleft:gpl-3.0
+  - A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.
+  - hits: alternative to
+- **[alpine-makers/alpine-proxy-scraper-checker](https://github.com/alpine-makers/alpine-proxy-scraper-checker)** · 29 pts · ★307 · 102.3★/day · NOASSERTION · new ⚠ no-license
+  - HTTP/HTTPS/SOCKS4/SOCKS5 proxy lists from the Alpine Proxy API plus a small free set of public sources, checked and filtered on your own PC. Add your own sources in regular.js to scrape more with your own PC. Node.js, terminal menu and web console.
+  - hits: api, scraper
+- **[maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed)** · 29 pts · ★6367 · 14.0★/day · Apache-2.0 · active
+  - Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.
+  - hits: llm, browser
+- **[ShinMegamiBoson/lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant)** · 28 pts · ★1682 · 26.7★/day · MIT · trending
+  - Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors
+  - hits: llm
+- **[wellmade-play/kimi-jailbreak-proxy](https://github.com/wellmade-play/kimi-jailbreak-proxy)** · 27 pts · ★79 · 79.0★/day · MIT · new
+  -  Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.
+  - hits: llm, api
+- **[chenhonggang-dev/astra-playbook](https://github.com/chenhonggang-dev/astra-playbook)** · 26 pts · ★183 · 91.5★/day · MIT · new
+  - Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less total time with the instructions; both groups passed 4/4 functional checks.
+  - hits: claude
+- **[dososo/blcaptain-book-pages](https://github.com/dososo/blcaptain-book-pages)** · 26 pts · ★65 · 65.0★/day · Apache-2.0 · new
+  - 书页图文 · 把一篇文章排成像书刊内页的多页图片，16 套版式，直接发 X 和小红书。适用于 Claude Code / Codex 的 Agent Skill。Turn articles into book-style page images.
+  - hits: agent, claude
+- **[2080online/pixel-engine](https://github.com/2080online/pixel-engine)** · 24 pts · ★54 · 54.0★/day · GPL-2.0 · new ⚠ copyleft:gpl-2.0
+  - Let AI agents draw real pixel art. Your agent writes short scripts, sees the result and fixes it. Saves PNG and layered .ase files. Works over MCP or the command line.
+  - hits: mcp, agent
+- **[JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow)** · 21 pts · ★7676 · 16.5★/day · MIT · active
+  - The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.
+  - hits: claude, llm
